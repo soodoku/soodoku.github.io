@@ -87,12 +87,25 @@ jobs:
         run: python .github/scripts/sync_papers.py --apply --report "$RUNNER_TEMP/paper-updates.md"
       - name: Record comparison
         run: cat "$RUNNER_TEMP/paper-updates.md" >> "$GITHUB_STEP_SUMMARY"
-      - uses: peter-evans/create-pull-request@v8
-        with:
-          branch: automation/sync-papers
-          base: main
-          delete-branch: true
-          add-paths: research/papers/*.pdf
-          commit-message: Update papers from mapped source repositories
-          title: Update papers from source repositories
-          body-path: ${{ runner.temp }}/paper-updates.md
+      - name: Open paper update PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_TITLE: Update papers from source repositories
+          COMMIT_MSG: Update papers from mapped source repositories
+        run: |
+          git add -- 'research/papers/*.pdf'
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git checkout -B automation/sync-papers
+          git commit -m "$COMMIT_MSG"
+          gh auth setup-git
+          git push --force origin automation/sync-papers
+          existing_pr="$(gh pr list --head automation/sync-papers --state open --json number --jq '.[0].number // empty')"
+          if [ -n "$existing_pr" ]; then
+            gh pr edit "$existing_pr" --title "$PR_TITLE" --body-file "$RUNNER_TEMP/paper-updates.md"
+          else
+            gh pr create --base main --head automation/sync-papers --title "$PR_TITLE" --body-file "$RUNNER_TEMP/paper-updates.md"
+          fi
