@@ -829,7 +829,7 @@
     {
       "id": "rank-preserving-calibration-for-multiclass-classification",
       "kind": "paper",
-      "title": "When Marginal Calibration Scrambles Ranks: Weak-Order KL Calibration for Multiclass Probabilities",
+      "title": "Rank-Preserving Marginal Calibration for Multiclass Probabilities",
       "primary_resource": "primary",
       "resources": [
         {
