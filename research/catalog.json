@@ -5524,7 +5524,7 @@
         }
       ],
       "description": [
-        "A movie can draw thousands of ratings on each of several sites. If the sites sampled the same tastes, would they agree on which movies are good? Across 3,628 films, Google audience approval and Metacritic’s critic score correlate at just 0.17. On 1,269 films with individual MovieLens ratings, we draw two groups of 50 voters for each film. Their approval rates correlate at 0.87 across films. Replacing one group with Google lowers that to 0.34. Viewers who previously favored action later gave action movies half a star more than viewers who liked action less. The two groups gave other films almost identical marks."
+        "Do critics and audiences agree on which movies are good? Do audiences on different sites agree with one another? Among 1,005 films with six published scores, Metacritic critics correlate at 0.83 with Letterboxd users and 0.23 with Google users. Across those same films, Letterboxd users correlate at 0.92 with IMDb users and 0.43 with Google users. MovieLens voting histories show that differences in taste can persist. Viewers who previously favored action gave later action films half a star more than viewers who liked action less, while the groups gave other films almost identical marks."
       ],
       "description_source": {
         "url": "https://github.com/soodoku/mixed_signals#readme",
