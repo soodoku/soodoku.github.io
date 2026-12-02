@@ -5504,15 +5504,27 @@
           "role": "code",
           "url": "https://github.com/soodoku/mixed_signals",
           "new_tab": true
+        },
+        {
+          "id": "manuscript",
+          "kind": "pdf",
+          "role": "manuscript",
+          "label": "Research paper",
+          "url": "https://raw.githubusercontent.com/soodoku/mixed_signals/master/ms/main.pdf",
+          "new_tab": true
         }
       ],
       "summary": [
         {
           "resource": "primary"
+        },
+        " · ",
+        {
+          "resource": "manuscript"
         }
       ],
       "description": [
-        "Google users’ approval and Metacritic’s critic score correlate at just 0.17 across 3,628 films. How much should two audiences agree? On 1,269 films, two random groups of 50 MovieLens voters per film give approval scores that correlate at 0.87. The same first group and Google correlate at 0.34. Viewers with a stronger earlier preference for action later rated the same action films half a star higher. On 619 films, an equal blend of IMDb and Letterboxd predicted later MovieLens ratings more closely than either source alone."
+        "A movie can draw thousands of ratings on each of several sites. If the sites sampled the same tastes, would they agree on which movies are good? Across 3,628 films, Google audience approval and Metacritic’s critic score correlate at just 0.17. On 1,269 films with individual MovieLens ratings, we draw two groups of 50 voters for each film. Their approval rates correlate at 0.87 across films. Replacing one group with Google lowers that to 0.34. Viewers who previously favored action later gave action movies half a star more than viewers who liked action less. The two groups gave other films almost identical marks."
       ],
       "description_source": {
         "url": "https://github.com/soodoku/mixed_signals#readme",
