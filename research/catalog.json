@@ -5512,7 +5512,7 @@
         }
       ],
       "description": [
-        "Across 3,628 films, Google users’ approval and Metacritic’s critic score correlate at just 0.17. How does one critic compare? On the same 1,549 films, James Berardinelli’s four-star ReelViews ratings correlate at 0.21 with Google approval and 0.71 with Metacritic, which includes ReelViews. For 1,276 films with later MovieLens ratings, IMDb alone predicts the audience average more closely than an equal blend of four scores."
+        "Across 3,628 films, Google users’ approval and Metacritic’s critic score correlate at 0.17. On 1,549 films rated by both and by James Berardinelli of ReelViews, his stars correlate at 0.21 with Google and 0.71 with Metacritic, which includes ReelViews. Does adding his score improve a prediction of later MovieLens ratings? On 962 films, adding ReelViews to an equal blend of four scores raises the average miss from 0.167 to 0.174 stars. IMDb alone misses by 0.121."
       ],
       "description_source": {
         "url": "https://github.com/soodoku/mixed_signals#readme",
