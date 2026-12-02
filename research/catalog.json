@@ -5512,12 +5512,12 @@
         }
       ],
       "description": [
-        "Audiences put I Am Sam near the 90th percentile among 3,148 films. Critics put it near the 15th. Does averaging help predict another audience’s verdict? For 1,276 films, an equal blend of four published scores missed the later MovieLens average by 0.159 stars. IMDb alone missed by 0.117."
+        "Across 3,628 films, Google users’ approval and Metacritic’s critic score correlate at just 0.17. How does one critic compare? On the same 1,549 films, James Berardinelli’s four-star ReelViews ratings correlate at 0.21 with Google approval and 0.71 with Metacritic, which includes ReelViews. For 1,276 films with later MovieLens ratings, IMDb alone predicts the audience average more closely than an equal blend of four scores."
       ],
       "description_source": {
         "url": "https://github.com/soodoku/mixed_signals#readme",
         "kind": "repository-readme",
-        "reviewed_on": "2026-11-24",
+        "reviewed_on": "2026-12-01",
         "text_type": "summary"
       }
     },
