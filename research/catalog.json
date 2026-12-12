@@ -1377,7 +1377,7 @@
     {
       "id": "inferring-treatment-compliance-from-delivery-window-data",
       "kind": "paper",
-      "title": "Inferring Treatment Compliance from Delivery-Window Data",
+      "title": "Using Delivery-Window Measurements to Estimate LATE with Unobserved Treatment Receipt",
       "primary_resource": "primary",
       "resources": [
         {
@@ -1412,7 +1412,7 @@
         }
       ],
       "description": [
-        "In randomized experiments with imperfect compliance, the LATE requires observing treatment receipt, and the Wald estimator requires monotonicity. When receipt is unobserved but the experiment has a pre-treatment time series and a distinct delivery window, a structural break test applied to the delivery window can classify treated units into compliers, never-takers, and defiers. This yields an inferred compliance rate with closed-form bias correction, an empirical test of monotonicity via defier detection, and a characterization of the complier subpopulation that can be projected onto the control group."
+        "When treatment receipt is unobserved in a randomized experiment with one-sided noncompliance, a delivery-window measurement may serve as an imperfect proxy. If the detector’s sensitivity and false-positive rate are known or estimated from suitable validation data, a misclassification correction can estimate the compliance rate used in the Wald estimator. Simulations illustrate how calibration and weak detection affect the estimate. The note neither tests monotonicity nor validates the proxy in real data."
       ]
     },
     {
