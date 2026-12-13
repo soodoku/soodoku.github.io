@@ -35,6 +35,12 @@ class CatalogTests(unittest.TestCase):
         self.catalog = load_catalog()
         self.entry = self.catalog["entries"][0]
 
+    def test_software_includes_related_packages_once(self):
+        page = research_catalog.render_software(self.catalog, "{{projects}}")
+        self.assertIn('href="https://github.com/appeler/ethnicolr"', page)
+        self.assertEqual(page.count('href="https://github.com/themains/piedomains"'), 1)
+        self.assertEqual(page.count(">python-espncricinfo</a>"), 1)
+
     def test_checked_in_page_matches_generator(self):
         generated = render(
             self.catalog, (ROOT / "research/page.template.html").read_text()
@@ -140,7 +146,14 @@ class CatalogTests(unittest.TestCase):
                     (root / folder / "index.html").write_bytes(
                         (ROOT / folder / "index.html").read_bytes()
                     )
-            for name in ("sitemap.xml", "llms.txt"):
+            (root / "software").mkdir()
+            for name in (
+                "software/index.html",
+                "software/descriptions.json",
+                "software/page.template.html",
+                "sitemap.xml",
+                "llms.txt",
+            ):
                 (root / name).write_text((ROOT / name).read_text())
             for entry in self.catalog["entries"]:
                 sub = root / "research" / entry["id"]

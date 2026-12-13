@@ -4,6 +4,7 @@
 
 - [Homepage](https://gsood.com/)
 - [Data, Research, and Software](https://gsood.com/research/)
+- [Software directory](https://gsood.com/software/)
 - [Goji Berries (Blog)](https://gojiberries.io/)
 
 ## Statistics and Research Methods
