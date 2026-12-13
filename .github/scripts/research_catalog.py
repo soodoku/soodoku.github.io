@@ -782,8 +782,61 @@ def render_swipe(catalog, template):
     )
 
 
+def render_software(catalog, template):
+    descriptions = json.loads((ROOT / "software/descriptions.json").read_text())
+    projects = {}
+    # A package can have its own entry and also accompany several papers.
+    for entry in catalog["entries"]:
+        for resource in entry["resources"]:
+            primary = (
+                entry["kind"] == "software"
+                and resource["id"] == entry["primary_resource"]
+            )
+            kind = entry["software_type"] if primary else resource.get("software_type")
+            if not kind:
+                continue
+            url = absolute_url(resource["url"])
+            parsed = urlsplit(url)
+            key = url.rstrip("/")
+            if parsed.hostname and parsed.hostname.endswith(".github.io"):
+                owner = parsed.hostname.split(".")[0]
+                key = f"https://github.com/{owner}{parsed.path.rstrip('/')}"
+            if key in projects and not primary:
+                continue
+            name = key.rsplit("/", 1)[-1]
+            title = entry["title"] if primary else resource["label"]
+            if primary and ":" in title:
+                name, title = title.split(":", 1)
+                name = name.removeprefix("🍠 ")
+            elif primary:
+                title = title.removeprefix(name + " — ")
+            if not primary:
+                title = title.removeprefix(name + ": ")
+                if title.lower().endswith(" package"):
+                    title += " · " + entry["title"]
+            title = descriptions.get(key, title)
+            keywords = key + " " + entry["title"]
+            if primary:
+                keywords += " " + plain_text(entry.get("description", []), entry)
+            projects[key] = (
+                name,
+                (
+                    f'<li data-keywords="{html.escape(keywords)}">'
+                    f'<a href="{html.escape(url)}">{html.escape(name)}</a>'
+                    f"<small>{SOFTWARE_ICONS[kind][1]}</small>"
+                    f"<p>{html.escape(title.strip())} "
+                    f'<a href="{entry_page_url(entry)}" '
+                    f'aria-label="Read about {html.escape(name)}">Details</a></p></li>'
+                ),
+            )
+    if unknown := descriptions.keys() - projects.keys():
+        raise ValueError(f"Unknown software URLs: {sorted(unknown)}")
+    rows = sorted(projects.values(), key=lambda row: row[0].casefold())
+    return fill(template, projects="\n".join(row for _, row in rows))
+
+
 def render_sitemap(catalog, _template=None):
-    urls = [SITE_URL, RESEARCH_URL]
+    urls = [SITE_URL, RESEARCH_URL, SITE_URL + "software/"]
     urls.extend(
         absolute_url(section["id"] + "/")
         for section in catalog["sections"]
@@ -826,6 +879,7 @@ def render_llms_txt(catalog, _template=None):
         "",
         f"- [Homepage]({SITE_URL})",
         f"- [Data, Research, and Software]({RESEARCH_URL})",
+        f"- [Software directory]({SITE_URL}software/)",
         "- [Goji Berries (Blog)](https://gojiberries.io/)",
     ]
     current_top = None
@@ -866,6 +920,7 @@ def render_llms_txt(catalog, _template=None):
 
 
 PAGES = (
+    (render_software, "software/page.template.html", "software/index.html"),
     (render, "research/page.template.html", "research/index.html"),
     (render_swipe, "research/swipe.template.html", "research/swipe.html"),
     (render_sitemap, None, "sitemap.xml"),
