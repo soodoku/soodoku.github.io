@@ -1,0 +1,1 @@
+I control gsood.com. I request exclusion from public access in the Internet Archive Wayback Machine of all archived captures of gsood.com, www.gsood.com, and gbytes.gsood.com, for both HTTP and HTTPS, including all paths and files on those three hostnames.
