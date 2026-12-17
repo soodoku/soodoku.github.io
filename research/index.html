@@ -117,7 +117,7 @@
               "url": "https://gsood.com/"
             }
           ],
-          "description": "Standard calibration minimizes average calibration error, which can hide large errors for minority groups. Leximin calibration instead minimizes the worst-off group's calibration error first, then the second-worst, and so on—applying the Rawlsian leximin criterion to the distribution of calibration quality across groups.",
+          "description": "Survey weights often cannot hit every population target: the targets come from sources that disagree, and weight caps limit how far any respondent can be pushed. Raking then stops wherever it stops, and a small group can end up far off its target. fairlex calibrates survey weights so that the worst percentage miss across margins is as small as possible, then the next worst, and so on, while keeping every weight within a fixed ratio of its base weight. The largest relative miss bounds the bias the misses can add to a weighted estimate, under conditions the documentation states.",
           "sameAs": "https://github.com/finite-sample/fairlex",
           "codeRepository": "https://github.com/finite-sample/fairlex"
         }
@@ -4479,7 +4479,7 @@
 </details>
 <details id="fairlex-leximin-calibration" data-kind="software">
 <summary><span class="entry-icon" role="img" aria-label="Package" title="Package">📦</span><a href="https://github.com/finite-sample/fairlex" target="_blank" class="entry-title">fairlex: leximin calibration</a></summary>
-<div class="abstract">Standard calibration minimizes average calibration error, which can hide large errors for minority groups. Leximin calibration instead minimizes the worst-off group&#x27;s calibration error first, then the second-worst, and so on—applying the Rawlsian leximin criterion to the distribution of calibration quality across groups.</div>
+<div class="abstract">Survey weights often cannot hit every population target: the targets come from sources that disagree, and weight caps limit how far any respondent can be pushed. Raking then stops wherever it stops, and a small group can end up far off its target. fairlex calibrates survey weights so that the worst percentage miss across margins is as small as possible, then the next worst, and so on, while keeping every weight within a fixed ratio of its base weight. The largest relative miss bounds the bias the misses can add to a weighted estimate, under conditions the documentation states.</div>
 </details>
 <details id="rank-preserving-calibration-for-multiclass-classification" data-kind="paper">
 <summary><a href="papers/multiclass-rank-calibration.pdf" target="_blank" class="entry-title">Rank-Preserving Marginal Calibration for Multiclass Probabilities</a><br> <span class="entry-icon" role="img" aria-label="Package" title="Package">📦</span><a href="https://github.com/finite-sample/rank-preserving-calibration" target="_blank">Rank Preserving Calibration of Multiclass Probabilities</a></summary>
