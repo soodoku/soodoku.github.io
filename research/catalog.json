@@ -39,6 +39,9 @@
             },
             {
               "entry": "from-scores-to-signs-pairwise-win-rate-estimation-with-calibrated-llm-judges"
+            },
+            {
+              "entry": "winference-calibrating-win-rates-when-preferences-cycle"
             }
           ]
         },
@@ -54,6 +57,9 @@
             },
             {
               "entry": "bloomjoin-bloom-filter-based-joins"
+            },
+            {
+              "entry": "rowvoi-the-fewest-columns-that-tell-rows-apart"
             }
           ]
         },
@@ -81,6 +87,9 @@
             },
             {
               "entry": "statqa-extract-multimodal-stats-q-a-from-tables-with-provenance"
+            },
+            {
+              "entry": "savitr-fast-ocr-of-indian-electoral-rolls-on-apple-silicon"
             }
           ]
         },
@@ -108,6 +117,12 @@
             },
             {
               "entry": "one-concept-at-a-time-subspace-constrained-causal-inference-for-high-dimensional-treatments"
+            },
+            {
+              "entry": "finite-selection-randomized-treatment-groups-with-balanced-covariates"
+            },
+            {
+              "entry": "tf-inference-tf-critical-values-for-single-instrument-iv"
             }
           ]
         },
@@ -132,6 +147,9 @@
             },
             {
               "entry": "scaling-ml-products-at-startups-a-practitioner-s-guide"
+            },
+            {
+              "entry": "stagecoachml-reusable-representations-for-online-prediction"
             }
           ]
         }
@@ -172,6 +190,12 @@
         {
           "entry": "instate-predict-spoken-language-from-last-name",
           "study_group": "Population estimates"
+        },
+        {
+          "entry": "nom-de-broom-clean-and-deduplicate-lists-of-messy-names"
+        },
+        {
+          "entry": "search-names-find-people-s-names-across-text-corpora"
         }
       ],
       "program_page": {
@@ -259,6 +283,39 @@
         },
         {
           "entry": "advertiser-promote-your-github-repositories-on-bluesky"
+        },
+        {
+          "entry": "batchlane-one-interface-for-llm-batch-jobs"
+        },
+        {
+          "entry": "slosizer-size-reserved-llm-capacity-to-latency-targets"
+        },
+        {
+          "entry": "understudy-scenario-testing-for-ai-agents"
+        },
+        {
+          "entry": "paper-voice-listen-to-academic-papers-math-included"
+        },
+        {
+          "entry": "dialtone-parse-validate-and-format-phone-numbers-in-r"
+        },
+        {
+          "entry": "idcheck-validate-identity-numbers-and-check-digits-in-r"
+        },
+        {
+          "entry": "foliolab-build-a-portfolio-site-from-github-repositories"
+        },
+        {
+          "entry": "allstar-tally-stats-across-your-github-repositories"
+        },
+        {
+          "entry": "starclass-cluster-your-starred-github-repositories"
+        },
+        {
+          "entry": "datasky-post-a-random-dataverse-dataset-to-bluesky"
+        },
+        {
+          "entry": "ycombo-post-a-random-github-repository-to-hacker-news"
         }
       ]
     },
@@ -275,6 +332,9 @@
             },
             {
               "entry": "user-auto-compute-citations-to-software-from-github"
+            },
+            {
+              "entry": "citation-sync-keep-citation-cff-in-sync-with-pyproject-toml"
             }
           ]
         },
@@ -9486,6 +9546,493 @@
         "reviewed_on": "2026-11-21",
         "text_type": "summary"
       }
+    },
+    {
+      "id": "nom-de-broom-clean-and-deduplicate-lists-of-messy-names",
+      "kind": "software",
+      "title": "nom-de-broom: Clean and Deduplicate Lists of Messy Names",
+      "primary_resource": "primary",
+      "resources": [
+        {
+          "id": "primary",
+          "kind": "repository",
+          "role": "code",
+          "url": "https://github.com/appeler/nom-de-broom",
+          "new_tab": true
+        }
+      ],
+      "summary": [
+        {
+          "resource": "primary"
+        }
+      ],
+      "description": [
+        "Administrative and donor files mix people with placeholders like “N/A” and with organizations, and write names in different orders. nom-de-broom flags the rows that are not people, sets aside tags and nicknames, parses each name into its parts, and deduplicates the list. Parsing is rule-based by default; ambiguous names can be sent to a machine-learning or LLM parser."
+      ],
+      "software_type": "package"
+    },
+    {
+      "id": "search-names-find-people-s-names-across-text-corpora",
+      "kind": "software",
+      "title": "search-names: Find People’s Names Across Text Corpora",
+      "primary_resource": "primary",
+      "resources": [
+        {
+          "id": "primary",
+          "kind": "repository",
+          "role": "code",
+          "url": "https://github.com/appeler/search-names",
+          "new_tab": true
+        }
+      ],
+      "summary": [
+        {
+          "resource": "primary"
+        }
+      ],
+      "description": [
+        "search-names cleans a list of personal names, adds aliases and titles, builds search patterns, and finds exact or fuzzy matches in CSV text corpora. Labeled relatives stay separate: “Kanhiya Lal S/o Goutam Lal” yields the name Kanhiya Lal and records Goutam Lal as his father. Matches are approximate and should be reviewed in context."
+      ],
+      "software_type": "package",
+      "coauthors": [
+        "Suriyan Laohaprapanon"
+      ]
+    },
+    {
+      "id": "finite-selection-randomized-treatment-groups-with-balanced-covariates",
+      "kind": "software",
+      "title": "finite-selection: Randomized Treatment Groups With Balanced Covariates",
+      "primary_resource": "primary",
+      "resources": [
+        {
+          "id": "primary",
+          "kind": "repository",
+          "role": "code",
+          "url": "https://github.com/finite-sample/finite-selection",
+          "new_tab": true
+        }
+      ],
+      "summary": [
+        {
+          "resource": "primary"
+        }
+      ],
+      "description": [
+        "A Python implementation of Carl Morris’s Finite Selection Model, built for the RAND Health Insurance Experiment. Treatment groups take turns picking units, like captains picking teams, each taking the unit that most improves its own design. A random turn order keeps randomization inference valid while the groups come out balanced. Allocations are checked against the R package FSM."
+      ],
+      "software_type": "package",
+      "first_published": "2026-10-15"
+    },
+    {
+      "id": "tf-inference-tf-critical-values-for-single-instrument-iv",
+      "kind": "software",
+      "title": "tf-inference: tF Critical Values for Single-Instrument IV",
+      "primary_resource": "primary",
+      "resources": [
+        {
+          "id": "primary",
+          "kind": "repository",
+          "role": "code",
+          "url": "https://github.com/finite-sample/tf-inference",
+          "new_tab": true
+        }
+      ],
+      "summary": [
+        {
+          "resource": "primary"
+        }
+      ],
+      "description": [
+        "With one instrument, the usual t-test for an instrumental-variable estimate can reject too often when the first stage is weak. Lee, McCrary, Moreira and Porter’s tF procedure fixes this by adjusting the critical value to the first-stage F statistic. tf-inference is an independent Python implementation, with precomputed tables for common confidence levels and numerical calibration for others."
+      ],
+      "software_type": "package",
+      "first_published": "2026-11-06"
+    },
+    {
+      "id": "winference-calibrating-win-rates-when-preferences-cycle",
+      "kind": "software",
+      "title": "winference: Calibrating Win Rates When Preferences Cycle",
+      "primary_resource": "primary",
+      "resources": [
+        {
+          "id": "primary",
+          "kind": "repository",
+          "role": "code",
+          "url": "https://github.com/finite-sample/winference",
+          "new_tab": true
+        }
+      ],
+      "summary": [
+        {
+          "resource": "primary"
+        }
+      ],
+      "description": [
+        "Arena-style win rates assume a single ranking, but preferences can cycle: A beats B, B beats C, and C beats A. winference splits pairwise comparisons into a ranking part and a cyclic part, calibrates win rates from the ranking part, and offers tests for whether model strengths differ across groups of tasks."
+      ],
+      "software_type": "package"
+    },
+    {
+      "id": "stagecoachml-reusable-representations-for-online-prediction",
+      "kind": "software",
+      "title": "stagecoachml: Reusable Representations for Online Prediction",
+      "primary_resource": "primary",
+      "resources": [
+        {
+          "id": "primary",
+          "kind": "repository",
+          "role": "code",
+          "url": "https://github.com/finite-sample/stagecoachml",
+          "new_tab": true
+        }
+      ],
+      "summary": [
+        {
+          "resource": "primary"
+        }
+      ],
+      "description": [
+        "stagecoachml splits a scikit-learn model into an upstream encoder and an online estimator. The encoder turns slow-changing inputs, such as a user’s history, into a vector that can be computed once and reused; the online estimator combines it with fresh context and candidate features at prediction time. The pair trains and evaluates as a single estimator."
+      ],
+      "software_type": "package"
+    },
+    {
+      "id": "rowvoi-the-fewest-columns-that-tell-rows-apart",
+      "kind": "software",
+      "title": "rowvoi: The Fewest Columns That Tell Rows Apart",
+      "primary_resource": "primary",
+      "resources": [
+        {
+          "id": "primary",
+          "kind": "repository",
+          "role": "code",
+          "url": "https://github.com/gojiplus/rowvoi",
+          "new_tab": true
+        }
+      ],
+      "summary": [
+        {
+          "resource": "primary"
+        }
+      ],
+      "description": [
+        "rowvoi finds the smallest set of columns that distinguishes a set of rows, and when you can ask about one column at a time, which column to ask about next. It supports column costs and budgets, and applies the same ideas to retrieval: the fewest passages needed to support an answer, and the question to ask when results are near-tied."
+      ],
+      "software_type": "package"
+    },
+    {
+      "id": "savitr-fast-ocr-of-indian-electoral-rolls-on-apple-silicon",
+      "kind": "software",
+      "title": "savitr: Fast OCR of Indian Electoral Rolls on Apple Silicon",
+      "primary_resource": "primary",
+      "resources": [
+        {
+          "id": "primary",
+          "kind": "repository",
+          "role": "code",
+          "url": "https://github.com/in-rolls/savitr",
+          "new_tab": true
+        }
+      ],
+      "summary": [
+        {
+          "resource": "primary"
+        }
+      ],
+      "description": [
+        "savitr runs Surya OCR on Apple Silicon through MLX, without a cloud GPU. It includes a model trained for electoral rolls that writes one compact line per voter, and a pipeline that turns scanned roll PDFs into a voter-level CSV."
+      ],
+      "software_type": "package"
+    },
+    {
+      "id": "batchlane-one-interface-for-llm-batch-jobs",
+      "kind": "software",
+      "title": "batchlane: One Interface for LLM Batch Jobs",
+      "primary_resource": "primary",
+      "resources": [
+        {
+          "id": "primary",
+          "kind": "repository",
+          "role": "code",
+          "url": "https://github.com/gojiplus/batchlane",
+          "new_tab": true
+        }
+      ],
+      "summary": [
+        {
+          "resource": "primary"
+        }
+      ],
+      "description": [
+        "Most LLM providers charge less for batch jobs that return within a day. batchlane submits a list of prompts to any of eight providers’ batch interfaces, splits jobs to fit provider limits, waits, and returns answers in input order with a blank where a row failed. Only the Anthropic adapter has been tested against the live API."
+      ],
+      "software_type": "package"
+    },
+    {
+      "id": "slosizer-size-reserved-llm-capacity-to-latency-targets",
+      "kind": "software",
+      "title": "slosizer: Size Reserved LLM Capacity to Latency Targets",
+      "primary_resource": "primary",
+      "resources": [
+        {
+          "id": "primary",
+          "kind": "repository",
+          "role": "code",
+          "url": "https://github.com/gojiplus/slosizer",
+          "new_tab": true
+        }
+      ],
+      "summary": [
+        {
+          "resource": "primary"
+        }
+      ],
+      "description": [
+        "Reserved LLM capacity is sold as throughput, but teams care about p95 and p99 latency. slosizer takes request logs, converts them into a provider’s capacity units, simulates queueing under bursty traffic, and recommends how many reserved units to buy, with the expected spare capacity and overflow."
+      ],
+      "software_type": "package"
+    },
+    {
+      "id": "understudy-scenario-testing-for-ai-agents",
+      "kind": "software",
+      "title": "understudy: Scenario Testing for AI Agents",
+      "primary_resource": "primary",
+      "resources": [
+        {
+          "id": "primary",
+          "kind": "repository",
+          "role": "code",
+          "url": "https://github.com/gojiplus/understudy",
+          "new_tab": true
+        }
+      ],
+      "summary": [
+        {
+          "resource": "primary"
+        }
+      ],
+      "description": [
+        "understudy simulates multi-turn users from YAML scenarios, runs them against an agent with mocked tools, and records a trace of messages, tool calls and handoffs. Tests assert on what the agent did, such as which tools it called, rather than on what it said."
+      ],
+      "software_type": "package"
+    },
+    {
+      "id": "paper-voice-listen-to-academic-papers-math-included",
+      "kind": "software",
+      "title": "paper-voice: Listen to Academic Papers, Math Included",
+      "primary_resource": "primary",
+      "resources": [
+        {
+          "id": "primary",
+          "kind": "repository",
+          "role": "code",
+          "url": "https://github.com/gojiplus/paper_voice",
+          "new_tab": true
+        }
+      ],
+      "summary": [
+        {
+          "resource": "primary"
+        }
+      ],
+      "description": [
+        "paper-voice turns PDFs, LaTeX and Markdown papers into audio, using an LLM to explain equations in spoken language instead of reading symbols. It uses OpenAI text-to-speech or an offline voice, and has a Streamlit web app."
+      ],
+      "software_type": "package"
+    },
+    {
+      "id": "dialtone-parse-validate-and-format-phone-numbers-in-r",
+      "kind": "software",
+      "title": "dialtone: Parse, Validate and Format Phone Numbers in R",
+      "primary_resource": "primary",
+      "resources": [
+        {
+          "id": "primary",
+          "kind": "repository",
+          "role": "code",
+          "url": "https://github.com/gojiplus/dialtone",
+          "new_tab": true
+        }
+      ],
+      "summary": [
+        {
+          "resource": "primary"
+        }
+      ],
+      "description": [
+        "dialtone checks whether each string in a vector is a valid phone number, what kind it is, which country it belongs to, and how to format it, across all 245 regions in Google’s libphonenumber metadata, without Java. Malformed values return FALSE or NA instead of stopping. Valid means well formed, not assigned."
+      ],
+      "software_type": "package",
+      "first_published": "2026-12-09"
+    },
+    {
+      "id": "idcheck-validate-identity-numbers-and-check-digits-in-r",
+      "kind": "software",
+      "title": "idcheck: Validate Identity Numbers and Check Digits in R",
+      "primary_resource": "primary",
+      "resources": [
+        {
+          "id": "primary",
+          "kind": "repository",
+          "role": "code",
+          "url": "https://github.com/gojiplus/idcheck",
+          "new_tab": true
+        }
+      ],
+      "summary": [
+        {
+          "resource": "primary"
+        }
+      ],
+      "description": [
+        "idcheck checks whether each string in a vector is a well-formed identity number, including its check digit where the scheme has one. It covers Indian identity and mobile numbers, US Social Security numbers, UK NHS numbers and payment cards, and returns FALSE for junk instead of stopping. It cannot tell whether a number was issued or to whom."
+      ],
+      "software_type": "package",
+      "first_published": "2026-12-08"
+    },
+    {
+      "id": "foliolab-build-a-portfolio-site-from-github-repositories",
+      "kind": "software",
+      "title": "FolioLab: Build a Portfolio Site From GitHub Repositories",
+      "primary_resource": "primary",
+      "resources": [
+        {
+          "id": "primary",
+          "kind": "repository",
+          "role": "code",
+          "url": "https://github.com/gojiplus/foliolab",
+          "new_tab": true
+        }
+      ],
+      "summary": [
+        {
+          "resource": "primary"
+        }
+      ],
+      "description": [
+        "FolioLab turns your GitHub repositories into a portfolio website, with LLM-written project summaries, and deploys it to Vercel or GitHub Pages. A GitHub Action builds an organization site and refreshes it on a schedule."
+      ],
+      "software_type": "app"
+    },
+    {
+      "id": "allstar-tally-stats-across-your-github-repositories",
+      "kind": "software",
+      "title": "allstar: Tally Stats Across Your GitHub Repositories",
+      "primary_resource": "primary",
+      "resources": [
+        {
+          "id": "primary",
+          "kind": "repository",
+          "role": "code",
+          "url": "https://github.com/gojiplus/allstar",
+          "new_tab": true
+        }
+      ],
+      "summary": [
+        {
+          "resource": "primary"
+        }
+      ],
+      "description": [
+        "A GitHub Action that totals repositories, stars, forks and open issues across the public repositories of chosen users and organizations, and writes the results as Markdown and JSON."
+      ],
+      "software_type": "action"
+    },
+    {
+      "id": "starclass-cluster-your-starred-github-repositories",
+      "kind": "software",
+      "title": "starclass: Cluster Your Starred GitHub Repositories",
+      "primary_resource": "primary",
+      "resources": [
+        {
+          "id": "primary",
+          "kind": "repository",
+          "role": "code",
+          "url": "https://github.com/gojiplus/starclass",
+          "new_tab": true
+        }
+      ],
+      "summary": [
+        {
+          "resource": "primary"
+        }
+      ],
+      "description": [
+        "A GitHub Action that groups your starred repositories into clusters by semantic similarity. New stars join existing clusters, so the grouping stays stable as the list grows."
+      ],
+      "software_type": "action"
+    },
+    {
+      "id": "datasky-post-a-random-dataverse-dataset-to-bluesky",
+      "kind": "software",
+      "title": "datasky: Post a Random Dataverse Dataset to Bluesky",
+      "primary_resource": "primary",
+      "resources": [
+        {
+          "id": "primary",
+          "kind": "repository",
+          "role": "code",
+          "url": "https://github.com/gojiplus/datasky",
+          "new_tab": true
+        }
+      ],
+      "summary": [
+        {
+          "resource": "primary"
+        }
+      ],
+      "description": [
+        "A GitHub Action that pulls the datasets in a Harvard Dataverse collection, commits the list to the repository, and posts a random one to Bluesky."
+      ],
+      "software_type": "action"
+    },
+    {
+      "id": "ycombo-post-a-random-github-repository-to-hacker-news",
+      "kind": "software",
+      "title": "ycombo: Post a Random GitHub Repository to Hacker News",
+      "primary_resource": "primary",
+      "resources": [
+        {
+          "id": "primary",
+          "kind": "repository",
+          "role": "code",
+          "url": "https://github.com/gojiplus/ycombo",
+          "new_tab": true
+        }
+      ],
+      "summary": [
+        {
+          "resource": "primary"
+        }
+      ],
+      "description": [
+        "A GitHub Action that picks a random public repository with at least five stars from your account or organizations and submits it to Hacker News as a Show HN post."
+      ],
+      "software_type": "action"
+    },
+    {
+      "id": "citation-sync-keep-citation-cff-in-sync-with-pyproject-toml",
+      "kind": "software",
+      "title": "citation-sync: Keep CITATION.cff in Sync With pyproject.toml",
+      "primary_resource": "primary",
+      "resources": [
+        {
+          "id": "primary",
+          "kind": "repository",
+          "role": "code",
+          "url": "https://github.com/recite/citation-sync",
+          "new_tab": true
+        }
+      ],
+      "summary": [
+        {
+          "resource": "primary"
+        }
+      ],
+      "description": [
+        "A GitHub Action that updates a repository’s CITATION.cff file from the PEP 621 metadata in pyproject.toml, validates it against the Citation File Format schema, and commits only when something changed."
+      ],
+      "software_type": "action"
     }
   ]
 }

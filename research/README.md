@@ -35,14 +35,6 @@ heading above the entries. Each placement’s optional `study_group` sets its
 subheading. The generator builds the overview from `program.template.html`,
 lists it in the sitemap, and links its entries back through their breadcrumbs.
 
-## Software directory
-
-The same command generates `software/index.html` from `software/page.template.html`.
-Commit it with the research pages. The directory includes standalone software and
-resources marked with `software_type`, including packages linked from papers.
-Optional task descriptions in `software/descriptions.json` replace short titles in the directory only.
-Share a search with `/software/?q=calibration`. All links work without JavaScript.
-
 ## Entries, resources, and sections
 
 The catalog uses JSON Schema, plus validation for references and sync destinations.
