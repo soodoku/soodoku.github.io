@@ -3243,15 +3243,6 @@
           "role": "code",
           "url": "https://github.com/recite/user",
           "new_tab": true
-        },
-        {
-          "id": "link-2",
-          "kind": "repository",
-          "role": "related",
-          "url": "https://github.com/recite/countpy",
-          "label": "Python metrics",
-          "new_tab": true,
-          "software_type": "app"
         }
       ],
       "summary": [
@@ -3262,15 +3253,6 @@
       "description": [
         "This project estimates Python package use by sampling public GitHub repositories and counting import statements. It provides data and a dashboard as an alternative to download counts, which can reflect automated installation rather than adoption."
       ],
-      "supporting": {
-        "related": [
-          [
-            {
-              "resource": "link-2"
-            }
-          ]
-        ]
-      },
       "description_source": {
         "url": "https://github.com/recite/user#readme",
         "kind": "repository-readme",
