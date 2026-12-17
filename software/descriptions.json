@@ -1,8 +1,0 @@
-{
-  "https://github.com/appeler/ethnicolr": "Estimate race and ethnicity distributions from names in Python. Review data coverage and limitations before interpreting estimates.",
-  "https://github.com/finite-sample/calibre": "Calibrate classifier probabilities and compare how often isotonic regression and other methods produce tied scores.",
-  "https://github.com/finite-sample/rmcp": "Run regressions and statistical tests in R from AI assistants using the Model Context Protocol (MCP).",
-  "https://github.com/gojiplus/layoutlens": "Detect CSS layout regressions with Playwright. Compare rendered pages for clipped text and overlapping elements.",
-  "https://github.com/recite/retract": "Check BibTeX and CSL JSON bibliographies against Retraction Watch locally or with GitHub Actions.",
-  "https://github.com/recite/pip-fund": "Find funding and sponsorship links for Python dependencies."
-}

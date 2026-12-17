@@ -2,7 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://gsood.com/</loc></url>
   <url><loc>https://gsood.com/research/</loc></url>
-  <url><loc>https://gsood.com/software/</loc></url>
   <url><loc>https://gsood.com/research/names/</loc></url>
   <url><loc>https://gsood.com/research/missing-women/</loc></url>
   <url><loc>https://gsood.com/research/queue-shift-updating-classifiers-under-a-staffing-budget/</loc></url>
@@ -13,9 +12,11 @@
   <url><loc>https://gsood.com/research/streaming-calibration-with-mwu-and-sgd/</loc></url>
   <url><loc>https://gsood.com/research/streamcal-streaming-probability-calibration/</loc></url>
   <url><loc>https://gsood.com/research/from-scores-to-signs-pairwise-win-rate-estimation-with-calibrated-llm-judges/</loc></url>
+  <url><loc>https://gsood.com/research/winference-calibrating-win-rates-when-preferences-cycle/</loc></url>
   <url><loc>https://gsood.com/research/setjoin-record-linkage-that-preserves-group-structure/</loc></url>
   <url><loc>https://gsood.com/research/tether-high-precision-record-linkage/</loc></url>
   <url><loc>https://gsood.com/research/bloomjoin-bloom-filter-based-joins/</loc></url>
+  <url><loc>https://gsood.com/research/rowvoi-the-fewest-columns-that-tell-rows-apart/</loc></url>
   <url><loc>https://gsood.com/research/the-micro-task-market-for-lemons-collecting-data-on-amazon-s-mechanical-turk/</loc></url>
   <url><loc>https://gsood.com/research/optimal-data-collection-when-strata-and-strata-variances-are-known/</loc></url>
   <url><loc>https://gsood.com/research/geo-sampling-sampling-randomly-from-the-streets/</loc></url>
@@ -23,6 +24,7 @@
   <url><loc>https://gsood.com/research/reporoulette-randomly-sample-github-repositories/</loc></url>
   <url><loc>https://gsood.com/research/unbiased-regression-with-costly-item-labels/</loc></url>
   <url><loc>https://gsood.com/research/statqa-extract-multimodal-stats-q-a-from-tables-with-provenance/</loc></url>
+  <url><loc>https://gsood.com/research/savitr-fast-ocr-of-indian-electoral-rolls-on-apple-silicon/</loc></url>
   <url><loc>https://gsood.com/research/inferring-treatment-compliance-from-delivery-window-data/</loc></url>
   <url><loc>https://gsood.com/research/two-regressions-and-a-bootstrap-regression-calibration-for-ml-generated-covariates-and-the-nonlinear-boundary/</loc></url>
   <url><loc>https://gsood.com/research/partial-credit-diagnosing-proxy-covariates-with-validation-swaps/</loc></url>
@@ -30,12 +32,15 @@
   <url><loc>https://gsood.com/research/smooth-operator-optimal-filtering-of-event-study-estimates/</loc></url>
   <url><loc>https://gsood.com/research/randomized-assignment-based-anticlustering-for-experiments-with-many-arms/</loc></url>
   <url><loc>https://gsood.com/research/one-concept-at-a-time-subspace-constrained-causal-inference-for-high-dimensional-treatments/</loc></url>
+  <url><loc>https://gsood.com/research/finite-selection-randomized-treatment-groups-with-balanced-covariates/</loc></url>
+  <url><loc>https://gsood.com/research/tf-inference-tf-critical-values-for-single-instrument-iv/</loc></url>
   <url><loc>https://gsood.com/research/incline-estimate-trend-at-a-particular-point-in-time-in-a-noisy-time-series/</loc></url>
   <url><loc>https://gsood.com/research/analytic-hessian-bandwidth-selection/</loc></url>
   <url><loc>https://gsood.com/research/a-lightweight-als-solver-for-iterative-gls/</loc></url>
   <url><loc>https://gsood.com/research/optimal-classification-cutoffs-for-f1-score-etc/</loc></url>
   <url><loc>https://gsood.com/research/pyppur-projection-pursuit-dimension-reduction-with-reconstruction-loss/</loc></url>
   <url><loc>https://gsood.com/research/scaling-ml-products-at-startups-a-practitioner-s-guide/</loc></url>
+  <url><loc>https://gsood.com/research/stagecoachml-reusable-representations-for-online-prediction/</loc></url>
   <url><loc>https://gsood.com/research/predicting-race-and-ethnicity-from-sequence-of-characters-in-a-name/</loc></url>
   <url><loc>https://gsood.com/research/sound-names-classify-names-based-on-sequence-of-sounds/</loc></url>
   <url><loc>https://gsood.com/research/graphic-names-classify-names-using-google-image-search-and-clarifai/</loc></url>
@@ -44,6 +49,8 @@
   <url><loc>https://gsood.com/research/naamkaran-a-generative-model-for-names/</loc></url>
   <url><loc>https://gsood.com/research/parsernaam-ml-assisted-name-parser/</loc></url>
   <url><loc>https://gsood.com/research/instate-predict-spoken-language-from-last-name/</loc></url>
+  <url><loc>https://gsood.com/research/nom-de-broom-clean-and-deduplicate-lists-of-messy-names/</loc></url>
+  <url><loc>https://gsood.com/research/search-names-find-people-s-names-across-text-corpora/</loc></url>
   <url><loc>https://gsood.com/research/exposed-shedding-blacklight-on-online-privacy/</loc></url>
   <url><loc>https://gsood.com/research/pwned-how-often-are-americans-online-accounts-breached/</loc></url>
   <url><loc>https://gsood.com/research/piedomains-predict-the-kind-of-content-hosted-by-a-domain/</loc></url>
@@ -65,8 +72,20 @@
   <url><loc>https://gsood.com/research/offprint-academic-website-theme/</loc></url>
   <url><loc>https://gsood.com/research/adjacent-related-repositories-recommender/</loc></url>
   <url><loc>https://gsood.com/research/advertiser-promote-your-github-repositories-on-bluesky/</loc></url>
+  <url><loc>https://gsood.com/research/batchlane-one-interface-for-llm-batch-jobs/</loc></url>
+  <url><loc>https://gsood.com/research/slosizer-size-reserved-llm-capacity-to-latency-targets/</loc></url>
+  <url><loc>https://gsood.com/research/understudy-scenario-testing-for-ai-agents/</loc></url>
+  <url><loc>https://gsood.com/research/paper-voice-listen-to-academic-papers-math-included/</loc></url>
+  <url><loc>https://gsood.com/research/dialtone-parse-validate-and-format-phone-numbers-in-r/</loc></url>
+  <url><loc>https://gsood.com/research/idcheck-validate-identity-numbers-and-check-digits-in-r/</loc></url>
+  <url><loc>https://gsood.com/research/foliolab-build-a-portfolio-site-from-github-repositories/</loc></url>
+  <url><loc>https://gsood.com/research/allstar-tally-stats-across-your-github-repositories/</loc></url>
+  <url><loc>https://gsood.com/research/starclass-cluster-your-starred-github-repositories/</loc></url>
+  <url><loc>https://gsood.com/research/datasky-post-a-random-dataverse-dataset-to-bluesky/</loc></url>
+  <url><loc>https://gsood.com/research/ycombo-post-a-random-github-repository-to-hacker-news/</loc></url>
   <url><loc>https://gsood.com/research/downloads-are-cheap-validated-use-as-a-measure-of-research-software/</loc></url>
   <url><loc>https://gsood.com/research/user-auto-compute-citations-to-software-from-github/</loc></url>
+  <url><loc>https://gsood.com/research/citation-sync-keep-citation-cff-in-sync-with-pyproject-toml/</loc></url>
   <url><loc>https://gsood.com/research/significant-error-citations-to-research-with-publicized-statistical-errors/</loc></url>
   <url><loc>https://gsood.com/research/propagation-of-error-approving-citations-to-problematic-research/</loc></url>
   <url><loc>https://gsood.com/research/get-notified-when-cited-article-is-retracted/</loc></url>

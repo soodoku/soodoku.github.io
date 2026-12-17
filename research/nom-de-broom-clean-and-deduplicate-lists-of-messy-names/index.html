@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>nom-de-broom: Clean and Deduplicate Lists of Messy Names | Gaurav Sood</title>
+
+	<meta charset="utf-8" />
+	<meta name="description" content="Administrative and donor files mix people with placeholders like “N/A” and with organizations, and write names in different orders. nom-de-broom flags the rows that are not people, sets aside tags and nicknames, parses each name into its parts, and deduplicates the list. Parsing is rule-based by default; ambiguous names can be sent to a machine-learning or LLM parser." />
+	<link rel="canonical" href="https://gsood.com/research/nom-de-broom-clean-and-deduplicate-lists-of-messy-names/" />
+	<meta name="distribution" content="global" />
+	<meta name="copyright" content="All material on this website is copyrighted to Gaurav Sood" />
+	<meta name="rating" content="General" />
+
+<link href="https://fonts.googleapis.com/css2?family=Roboto" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Raleway" rel="stylesheet">
+<link href="/style.css" rel="stylesheet" type="text/css">
+<link rel="icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#1D4ED8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="citation_title" content="nom-de-broom: Clean and Deduplicate Lists of Messy Names" />
+	<meta name="citation_author" content="Gaurav Sood" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "@id": "https://gsood.com/research/nom-de-broom-clean-and-deduplicate-lists-of-messy-names/",
+  "name": "nom-de-broom: Clean and Deduplicate Lists of Messy Names",
+  "headline": "nom-de-broom: Clean and Deduplicate Lists of Messy Names",
+  "url": "https://gsood.com/research/nom-de-broom-clean-and-deduplicate-lists-of-messy-names/",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Gaurav Sood",
+      "url": "https://gsood.com/"
+    }
+  ],
+  "description": "Administrative and donor files mix people with placeholders like “N/A” and with organizations, and write names in different orders. nom-de-broom flags the rows that are not people, sets aside tags and nicknames, parses each name into its parts, and deduplicates the list. Parsing is rule-based by default; ambiguous names can be sent to a machine-learning or LLM parser.",
+  "sameAs": "https://github.com/appeler/nom-de-broom",
+  "codeRepository": "https://github.com/appeler/nom-de-broom"
+}
+</script>
+<link rel="stylesheet" href="/research/headings.css">
+<script defer src="/research/recent.js"></script>
+</head>
+
+<body bgcolor="#ffffff" background="/images/bg.gif" topmargin="0" leftmargin="0" rightmargin="0">
+
+<div class="container study-layout">
+  <nav class="sidebar research-sidebar" aria-label="Main navigation">
+    <div class="site-title">
+      <a href="/" aria-label="Gaurav Sood, home"><span class="first">g</span><span class="last">sood</span></a>
+    </div>
+    <ul>
+      <li><a href="/index.html">Home</a></li>
+      <li><a href="/research/"><span class="wide-label">Data, Research, and Software</span><span class="compact-label">Research</span></a></li>
+      <li><a href="https://gojiberries.io">Blog</a></li>
+    </ul>
+  </nav>
+  <main class="content">
+    <article id="research" class="entry-page">
+      <nav class="program-breadcrumb" aria-label="Breadcrumb"><a href="/research/">Research</a> <span aria-hidden="true">›</span> <a href="/research/names/">Names and Name-Based Inference</a></nav>
+      <div class="entry-meta"><span class="entry-icon" role="img" aria-label="Package" title="Package">📦</span><a href="https://github.com/appeler/nom-de-broom" target="_blank" class="entry-title">nom-de-broom: Clean and Deduplicate Lists of Messy Names</a></div>
+      <div class="abstract">Administrative and donor files mix people with placeholders like “N/A” and with organizations, and write names in different orders. nom-de-broom flags the rows that are not people, sets aside tags and nicknames, parses each name into its parts, and deduplicates the list. Parsing is rule-based by default; ambiguous names can be sent to a machine-learning or LLM parser.</div>
+      <section class="citation-section">
+        <p class="citation-text"><span class="supporting-label">Cite:</span> Gaurav Sood. &quot;nom-de-broom: Clean and Deduplicate Lists of Messy Names.&quot; https://gsood.com/research/nom-de-broom-clean-and-deduplicate-lists-of-messy-names/</p>
+        <div class="bibtex-header"><span class="supporting-label">BibTeX:</span> <button type="button" class="copy-btn">Copy</button></div>
+        <pre class="bibtex-block"><code>@software{soodnom,
+  author = {Gaurav Sood},
+  title = {{nom-de-broom: Clean and Deduplicate Lists of Messy Names}},
+  url = {https://github.com/appeler/nom-de-broom}
+}</code></pre>
+      </section>
+    </article>
+  </main>
+</div>
+<script>
+document.addEventListener("click", function (event) {
+  var btn = event.target.closest(".copy-btn");
+  if (!btn) return;
+  var pre = btn.closest(".citation-section").querySelector("pre");
+  if (!pre || !navigator.clipboard) return;
+  navigator.clipboard.writeText(pre.textContent).then(function () {
+    var orig = btn.textContent;
+    btn.textContent = "Copied";
+    setTimeout(function () { btn.textContent = orig; }, 1500);
+  });
+});
+</script>
+</body>
+</html>

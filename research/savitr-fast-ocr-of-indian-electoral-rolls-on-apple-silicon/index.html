@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>savitr: Fast OCR of Indian Electoral Rolls on Apple Silicon | Gaurav Sood</title>
+
+	<meta charset="utf-8" />
+	<meta name="description" content="savitr runs Surya OCR on Apple Silicon through MLX, without a cloud GPU. It includes a model trained for electoral rolls that writes one compact line per voter, and a pipeline that turns scanned roll PDFs into a voter-level CSV." />
+	<link rel="canonical" href="https://gsood.com/research/savitr-fast-ocr-of-indian-electoral-rolls-on-apple-silicon/" />
+	<meta name="distribution" content="global" />
+	<meta name="copyright" content="All material on this website is copyrighted to Gaurav Sood" />
+	<meta name="rating" content="General" />
+
+<link href="https://fonts.googleapis.com/css2?family=Roboto" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Raleway" rel="stylesheet">
+<link href="/style.css" rel="stylesheet" type="text/css">
+<link rel="icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#1D4ED8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="citation_title" content="savitr: Fast OCR of Indian Electoral Rolls on Apple Silicon" />
+	<meta name="citation_author" content="Gaurav Sood" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "@id": "https://gsood.com/research/savitr-fast-ocr-of-indian-electoral-rolls-on-apple-silicon/",
+  "name": "savitr: Fast OCR of Indian Electoral Rolls on Apple Silicon",
+  "headline": "savitr: Fast OCR of Indian Electoral Rolls on Apple Silicon",
+  "url": "https://gsood.com/research/savitr-fast-ocr-of-indian-electoral-rolls-on-apple-silicon/",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Gaurav Sood",
+      "url": "https://gsood.com/"
+    }
+  ],
+  "description": "savitr runs Surya OCR on Apple Silicon through MLX, without a cloud GPU. It includes a model trained for electoral rolls that writes one compact line per voter, and a pipeline that turns scanned roll PDFs into a voter-level CSV.",
+  "sameAs": "https://github.com/in-rolls/savitr",
+  "codeRepository": "https://github.com/in-rolls/savitr"
+}
+</script>
+<link rel="stylesheet" href="/research/headings.css">
+<script defer src="/research/recent.js"></script>
+</head>
+
+<body bgcolor="#ffffff" background="/images/bg.gif" topmargin="0" leftmargin="0" rightmargin="0">
+
+<div class="container study-layout">
+  <nav class="sidebar research-sidebar" aria-label="Main navigation">
+    <div class="site-title">
+      <a href="/" aria-label="Gaurav Sood, home"><span class="first">g</span><span class="last">sood</span></a>
+    </div>
+    <ul>
+      <li><a href="/index.html">Home</a></li>
+      <li><a href="/research/"><span class="wide-label">Data, Research, and Software</span><span class="compact-label">Research</span></a></li>
+      <li><a href="https://gojiberries.io">Blog</a></li>
+    </ul>
+  </nav>
+  <main class="content">
+    <article id="research" class="entry-page">
+      <p class="entry-breadcrumb"><a href="/research/#econometrics-statistics-and-data-collection">&larr; <span class="catalog-heading">Statistics <span class="minor-word">and</span> Research Methods</span> › <span class="catalog-heading">Data Collection</span></a></p>
+      <div class="entry-meta"><span class="entry-icon" role="img" aria-label="Package" title="Package">📦</span><a href="https://github.com/in-rolls/savitr" target="_blank" class="entry-title">savitr: Fast OCR of Indian Electoral Rolls on Apple Silicon</a></div>
+      <div class="abstract">savitr runs Surya OCR on Apple Silicon through MLX, without a cloud GPU. It includes a model trained for electoral rolls that writes one compact line per voter, and a pipeline that turns scanned roll PDFs into a voter-level CSV.</div>
+      <section class="citation-section">
+        <p class="citation-text"><span class="supporting-label">Cite:</span> Gaurav Sood. &quot;savitr: Fast OCR of Indian Electoral Rolls on Apple Silicon.&quot; https://gsood.com/research/savitr-fast-ocr-of-indian-electoral-rolls-on-apple-silicon/</p>
+        <div class="bibtex-header"><span class="supporting-label">BibTeX:</span> <button type="button" class="copy-btn">Copy</button></div>
+        <pre class="bibtex-block"><code>@software{soodsavitr,
+  author = {Gaurav Sood},
+  title = {{savitr: Fast OCR of Indian Electoral Rolls on Apple Silicon}},
+  url = {https://github.com/in-rolls/savitr}
+}</code></pre>
+      </section>
+    </article>
+  </main>
+</div>
+<script>
+document.addEventListener("click", function (event) {
+  var btn = event.target.closest(".copy-btn");
+  if (!btn) return;
+  var pre = btn.closest(".citation-section").querySelector("pre");
+  if (!pre || !navigator.clipboard) return;
+  navigator.clipboard.writeText(pre.textContent).then(function () {
+    var orig = btn.textContent;
+    btn.textContent = "Copied";
+    setTimeout(function () { btn.textContent = orig; }, 1500);
+  });
+});
+</script>
+</body>
+</html>
