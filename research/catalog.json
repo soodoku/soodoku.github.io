@@ -1163,15 +1163,13 @@
         "Doug Ahler",
         "Carrie Roush"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "Political Science Research and Methods"
-          ]
-        },
-        ", 13(1), 1–20, 2025."
-      ],
+      "publication": {
+        "venue": "Political Science Research and Methods",
+        "volume": "13",
+        "issue": "1",
+        "pages": "1–20",
+        "year": 2025
+      },
       "publication_url": "https://doi.org/10.1017/psrm.2021.57",
       "site_author_position": 3
     },
@@ -1953,15 +1951,12 @@
       "coauthors": [
         "Ken Cor"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "ACM Web Science Conference"
-          ]
-        },
-        ", 289–293, 2019."
-      ],
+      "publication": {
+        "venue": "Proceedings of the 10th ACM Conference on Web Science",
+        "pages": "289–292",
+        "year": 2019,
+        "type": "conference"
+      },
       "publication_url": "https://doi.org/10.1145/3292522.3326046",
       "details": [
         {
@@ -2308,15 +2303,10 @@
       "coauthors": [
         "Lucas Shen"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "Information, Communication & Society"
-          ]
-        },
-        ", 2026."
-      ],
+      "publication": {
+        "venue": "Information, Communication & Society",
+        "year": 2026
+      },
       "publication_url": "https://doi.org/10.1080/1369118X.2026.2665253",
       "site_author_position": 2
     },
@@ -2475,15 +2465,12 @@
         "Lucas Shen",
         "Daniel Weitzel"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "Journal of Online Trust and Safety"
-          ]
-        },
-        ", 3(2), 2026."
-      ],
+      "publication": {
+        "venue": "Journal of Online Trust and Safety",
+        "volume": "3",
+        "issue": "2",
+        "year": 2026
+      },
       "publication_url": "https://doi.org/10.54501/jots.v3i2.286",
       "site_author_position": 2
     },
@@ -2925,15 +2912,13 @@
       "coauthors": [
         "Andrew Gelman"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "CHANCE"
-          ]
-        },
-        ", 37(3), 70–72, 2024."
-      ],
+      "publication": {
+        "venue": "CHANCE",
+        "volume": "37",
+        "issue": "3",
+        "pages": "70–72",
+        "year": 2024
+      },
       "publication_url": "https://doi.org/10.1080/09332480.2024.2416879"
     },
     {
@@ -3347,15 +3332,12 @@
       "coauthors": [
         "Andrew Guess"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "The Political Methodologist. 24(1): 2016"
-          ]
-        },
-        "."
-      ],
+      "publication": {
+        "venue": "The Political Methodologist",
+        "volume": "24",
+        "issue": "1",
+        "year": 2016
+      },
       "publication_url": "https://polmeth.org/blog/numbers-toward-more-precise-numerical-summaries"
     },
     {
@@ -3525,9 +3507,13 @@
         "Suriyan Laohaprapanon"
       ],
       "first_published": "2018-05-05",
-      "publication": [
-        "arXiv:1805.02109, first posted in 2018 and revised in 2023."
-      ],
+      "publication": {
+        "type": "preprint",
+        "venue": "arXiv",
+        "arxiv": "1805.02109",
+        "year": 2018,
+        "note": "first posted in 2018 and revised in 2023"
+      },
       "publication_url": "https://doi.org/10.48550/arXiv.1805.02109",
       "site_author_position": 3
     },
@@ -4026,15 +4012,13 @@
         "Shanto Iyengar",
         "Yphtach Lelkes"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "Public Opinion Quarterly."
-          ]
-        },
-        " 76(3), 405–431, 2012."
-      ],
+      "publication": {
+        "venue": "Public Opinion Quarterly",
+        "volume": "76",
+        "issue": "3",
+        "pages": "405–431",
+        "year": 2012
+      },
       "publication_url": "https://doi.org/10.1093/poq/nfs038",
       "site_author_position": 2
     },
@@ -4209,15 +4193,13 @@
       "coauthors": [
         "Doug Ahler"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "The Journal of Politics"
-          ]
-        },
-        ". 80(3), 964–981, 2018."
-      ],
+      "publication": {
+        "venue": "The Journal of Politics",
+        "volume": "80",
+        "issue": "3",
+        "pages": "964–981",
+        "year": 2018
+      },
       "publication_url": "https://doi.org/10.1086/697253",
       "site_author_position": 2
     },
@@ -4312,15 +4294,13 @@
       "coauthors": [
         "Doug Ahler"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "Political Behavior"
-          ]
-        },
-        ", 45(4), 1581–1607, 2023."
-      ],
+      "publication": {
+        "venue": "Political Behavior",
+        "volume": "45",
+        "issue": "4",
+        "pages": "1581–1607",
+        "year": 2023
+      },
       "publication_url": "https://doi.org/10.1007/s11109-022-09780-8",
       "site_author_position": 2
     },
@@ -4423,16 +4403,13 @@
       "coauthors": [
         "Shanto Iyengar"
       ],
-      "publication": [
-        "In ",
-        {
-          "tag": "i",
-          "children": [
-            "The Feeling, Thinking Citizen: Essays in Honor of Milton Lodge."
-          ]
-        },
-        " 2018."
-      ],
+      "publication": {
+        "venue": "The Feeling, Thinking Citizen: Essays in Honor of Milton Lodge",
+        "pages": "195–227",
+        "year": 2018,
+        "type": "chapter",
+        "publisher": "Routledge"
+      },
       "publication_url": "https://doi.org/10.4324/9781351215947-11"
     },
     {
@@ -4656,15 +4633,13 @@
         "Yphtach Lelkes",
         "Shanto Iyengar"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "American Journal of Political Science."
-          ]
-        },
-        " 61(1): 5–20, 2017."
-      ],
+      "publication": {
+        "venue": "American Journal of Political Science",
+        "volume": "61",
+        "issue": "1",
+        "pages": "5–20",
+        "year": 2017
+      },
       "publication_url": "https://doi.org/10.1111/ajps.12237",
       "site_author_position": 2
     },
@@ -4721,15 +4696,11 @@
       "coauthors": [
         "Lucas Shen"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "Journal of Quantitative Description: Digital Media"
-          ]
-        },
-        ", 4, 2024."
-      ],
+      "publication": {
+        "venue": "Journal of Quantitative Description: Digital Media",
+        "volume": "4",
+        "year": 2024
+      },
       "publication_url": "https://doi.org/10.51685/jqd.2024.011"
     },
     {
@@ -4855,15 +4826,13 @@
         "Floor van Maaren",
         "Jon Krosnick"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "Sociological Methods & Research"
-          ]
-        },
-        ", 51(2), 605–631, 2022."
-      ],
+      "publication": {
+        "venue": "Sociological Methods & Research",
+        "volume": "51",
+        "issue": "2",
+        "pages": "605–631",
+        "year": 2022
+      },
       "publication_url": "https://doi.org/10.1177/0049124119875959",
       "site_author_position": 4
     },
@@ -5077,15 +5046,13 @@
       "coauthors": [
         "Daniel Weitzel"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "Journal of Elections, Public Opinion and Parties"
-          ]
-        },
-        ", 35(2), 247–268, 2025."
-      ],
+      "publication": {
+        "venue": "Journal of Elections, Public Opinion and Parties",
+        "volume": "35",
+        "issue": "2",
+        "pages": "247–268",
+        "year": 2025
+      },
       "publication_url": "https://doi.org/10.1080/17457289.2025.2474411"
     },
     {
@@ -5120,15 +5087,13 @@
       "coauthors": [
         "Ian O'Flynn"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "Deliberative Mini-Publics."
-          ]
-        },
-        " 41–58, 2014. ECPR Press."
-      ],
+      "publication": {
+        "venue": "Deliberative Mini-Publics",
+        "pages": "41–58",
+        "year": 2014,
+        "type": "chapter",
+        "publisher": "ECPR Press"
+      },
       "publication_url": "https://ecpr.eu/Shop/ShopProductInfo?productID=123"
     },
     {
@@ -5245,15 +5210,13 @@
         "James Fishkin",
         "Kyu Hahn"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "The British Journal of Political Science"
-          ]
-        },
-        ". 52(3), 1205–1225, 2022."
-      ],
+      "publication": {
+        "venue": "British Journal of Political Science",
+        "volume": "52",
+        "issue": "3",
+        "pages": "1205–1225",
+        "year": 2022
+      },
       "publication_url": "https://doi.org/10.1017/S0007123421000168",
       "site_author_position": 2
     },
@@ -5386,15 +5349,13 @@
         "Jalal Mistaffa",
         "Nahwi Saeed"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "Democratization"
-          ]
-        },
-        ". 26(7), 1299–1317, 2019."
-      ],
+      "publication": {
+        "venue": "Democratization",
+        "volume": "26",
+        "issue": "7",
+        "pages": "1299–1317",
+        "year": 2019
+      },
       "publication_url": "https://doi.org/10.1080/13510347.2019.1629906",
       "site_author_position": 2
     },
@@ -5705,15 +5666,13 @@
         "Trevor Tompson",
         "Wendy Gross"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "The ANNALS of the American Academy of Political and Social Science"
-          ]
-        },
-        ", 700(1), 41–54, 2022."
-      ],
+      "publication": {
+        "venue": "The ANNALS of the American Academy of Political and Social Science",
+        "volume": "700",
+        "issue": "1",
+        "pages": "41–54",
+        "year": 2022
+      },
       "publication_url": "https://doi.org/10.1177/00027162221098020",
       "site_author_position": 6
     },
@@ -5810,15 +5769,13 @@
         "Oliver Hyman-Metzger",
         "Michelle Zee"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "Journal of Political Economy Microeconomics"
-          ]
-        },
-        ", 1(3), 506–516, 2023."
-      ],
+      "publication": {
+        "venue": "Journal of Political Economy Microeconomics",
+        "volume": "1",
+        "issue": "3",
+        "pages": "506–516",
+        "year": 2023
+      },
       "publication_url": "https://doi.org/10.1086/724744",
       "site_author_position": 3
     },
@@ -6566,15 +6523,12 @@
         "Daniel Stone",
         "Justin Wallace"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "European Journal of Political Economy"
-          ]
-        },
-        ", 63, 101877, 2020."
-      ],
+      "publication": {
+        "venue": "European Journal of Political Economy",
+        "volume": "63",
+        "pages": "101877",
+        "year": 2020
+      },
       "publication_url": "https://doi.org/10.1016/j.ejpoleco.2020.101877",
       "site_author_position": 2
     },
@@ -6673,15 +6627,12 @@
       "coauthors": [
         "Yphtach Lelkes"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "Oxford Research Encyclopedia of Politics"
-          ]
-        },
-        ". 2018."
-      ],
+      "publication": {
+        "venue": "Oxford Research Encyclopedia of Politics",
+        "year": 2018,
+        "type": "encyclopedia",
+        "publisher": "Oxford University Press"
+      },
       "publication_url": "https://doi.org/10.1093/acrefore/9780190228637.013.39"
     },
     {
@@ -7030,15 +6981,13 @@
         "Markus Prior",
         "Kabir Khanna"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "Quarterly Journal of Political Science."
-          ]
-        },
-        " 10(4), 489–518, 2015."
-      ],
+      "publication": {
+        "venue": "Quarterly Journal of Political Science",
+        "volume": "10",
+        "issue": "4",
+        "pages": "489–518",
+        "year": 2015
+      },
       "publication_url": "https://doi.org/10.1561/100.00014127",
       "site_author_position": 2
     },
@@ -7129,15 +7078,13 @@
       "coauthors": [
         "Kabir Khanna"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "Political Behavior"
-          ]
-        },
-        ". 40(1): 79–101, 2018."
-      ],
+      "publication": {
+        "venue": "Political Behavior",
+        "volume": "40",
+        "issue": "1",
+        "pages": "79–101",
+        "year": 2018
+      },
       "publication_url": "https://doi.org/10.1007/s11109-017-9395-7",
       "site_author_position": 2
     },
@@ -7230,15 +7177,13 @@
       "coauthors": [
         "Carrie Roush"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "Quarterly Journal of Political Science"
-          ]
-        },
-        ", 18(1), 131–151, 2023."
-      ],
+      "publication": {
+        "venue": "Quarterly Journal of Political Science",
+        "volume": "18",
+        "issue": "1",
+        "pages": "131–151",
+        "year": 2023
+      },
       "publication_url": "https://doi.org/10.1561/100.00020178",
       "site_author_position": 2
     },
@@ -7495,16 +7440,13 @@
         "Josh Pasek",
         "Jon Krosnick"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "Journal of Communication."
-          ]
-        },
-        " 65(4): 660–673, 2015",
-        "."
-      ],
+      "publication": {
+        "venue": "Journal of Communication",
+        "volume": "65",
+        "issue": "4",
+        "pages": "660–673",
+        "year": 2015
+      },
       "publication_url": "https://doi.org/10.1111/jcom.12165",
       "site_author_position": 2
     },
@@ -7607,15 +7549,13 @@
       "coauthors": [
         "Ken Cor"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "Political Analysis"
-          ]
-        },
-        ". 24(2): 226–242, 2016."
-      ],
+      "publication": {
+        "venue": "Political Analysis",
+        "volume": "24",
+        "issue": "2",
+        "pages": "226–242",
+        "year": 2016
+      },
       "publication_url": "https://doi.org/10.1093/pan/mpw010",
       "site_author_position": 2
     },
@@ -7728,15 +7668,13 @@
         "Lucas Shen",
         "Daniel Weitzel"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "Public Opinion Quarterly"
-          ]
-        },
-        ", 89(3), 812–836, 2025."
-      ],
+      "publication": {
+        "venue": "Public Opinion Quarterly",
+        "volume": "89",
+        "issue": "3",
+        "pages": "812–836",
+        "year": 2025
+      },
       "publication_url": "https://doi.org/10.1093/poq/nfaf044",
       "site_author_position": 2
     },
@@ -7862,15 +7800,13 @@
       "coauthors": [
         "Doug Ahler"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "Misinformation and Mass Audiences."
-          ]
-        },
-        " 2018. University of Texas Press."
-      ],
+      "publication": {
+        "venue": "Misinformation and Mass Audiences",
+        "pages": "71–90",
+        "year": 2018,
+        "type": "chapter",
+        "publisher": "University of Texas Press"
+      },
       "publication_url": "https://doi.org/10.7560/314555-006",
       "site_author_position": 2
     },
@@ -8265,15 +8201,10 @@
         "Derek Willis",
         "Avidit Acharya"
       ],
-      "publication": [
-        {
-          "tag": "i",
-          "children": [
-            "Journal of Sports Analytics."
-          ]
-        },
-        " 2023."
-      ]
+      "publication": {
+        "venue": "Journal of Sports Analytics",
+        "year": 2023
+      }
     },
     {
       "id": "the-effect-of-gender-quotas-on-some-qualities-of-elites",
@@ -9245,9 +9176,12 @@
       "coauthors": [
         "Atul Dhingra"
       ],
-      "publication": [
-        "arXiv:2304.10660, 2023."
-      ],
+      "publication": {
+        "type": "preprint",
+        "venue": "arXiv",
+        "arxiv": "2304.10660",
+        "year": 2023
+      },
       "site_author_position": 2
     },
     {
