@@ -1118,7 +1118,7 @@
     {
       "id": "the-micro-task-market-for-lemons-collecting-data-on-amazon-s-mechanical-turk",
       "kind": "paper",
-      "title": "The Micro-Task Market for \"Lemons\": Collecting Data on Amazon's Mechanical Turk",
+      "title": "The Micro-Task Market for Lemons: Data Quality on Amazon's Mechanical Turk",
       "primary_resource": "primary",
       "resources": [
         {
@@ -1172,7 +1172,8 @@
         },
         ", 13(1), 1–20, 2025."
       ],
-      "publication_url": "https://doi.org/10.1017/psrm.2021.57"
+      "publication_url": "https://doi.org/10.1017/psrm.2021.57",
+      "site_author_position": 3
     },
     {
       "id": "optimal-data-collection-when-strata-and-strata-variances-are-known",
@@ -2316,7 +2317,8 @@
         },
         ", 2026."
       ],
-      "publication_url": "https://doi.org/10.1080/1369118X.2026.2665253"
+      "publication_url": "https://doi.org/10.1080/1369118X.2026.2665253",
+      "site_author_position": 2
     },
     {
       "id": "know-your-ip",
@@ -2482,7 +2484,8 @@
         },
         ", 3(2), 2026."
       ],
-      "publication_url": "https://doi.org/10.54501/jots.v3i2.286"
+      "publication_url": "https://doi.org/10.54501/jots.v3i2.286",
+      "site_author_position": 2
     },
     {
       "id": "rmcp-r-mcp-community-server",
@@ -4032,7 +4035,8 @@
         },
         " 76(3), 405–431, 2012."
       ],
-      "publication_url": "https://doi.org/10.1093/poq/nfs038"
+      "publication_url": "https://doi.org/10.1093/poq/nfs038",
+      "site_author_position": 2
     },
     {
       "id": "the-parties-in-our-heads-misperceptions-about-party-composition-and-their-consequences",
@@ -4214,7 +4218,8 @@
         },
         ". 80(3), 964–981, 2018."
       ],
-      "publication_url": "https://doi.org/10.1086/697253"
+      "publication_url": "https://doi.org/10.1086/697253",
+      "site_author_position": 2
     },
     {
       "id": "typecast-a-routine-mental-shortcut-causes-party-stereotyping",
@@ -4316,7 +4321,8 @@
         },
         ", 45(4), 1581–1607, 2023."
       ],
-      "publication_url": "https://doi.org/10.1007/s11109-022-09780-8"
+      "publication_url": "https://doi.org/10.1007/s11109-022-09780-8",
+      "site_author_position": 2
     },
     {
       "id": "all-in-the-eye-of-the-beholder-partisan-affect-and-ideological-accountability",
@@ -4659,12 +4665,13 @@
         },
         " 61(1): 5–20, 2017."
       ],
-      "publication_url": "https://doi.org/10.1111/ajps.12237"
+      "publication_url": "https://doi.org/10.1111/ajps.12237",
+      "site_author_position": 2
     },
     {
       "id": "holier-than-thou-no-large-partisan-gap-in-consumption-of-pornography-online",
       "kind": "paper",
-      "title": "Holier Than Thou? No Large Partisan Gap in Consumption of Pornography Online",
+      "title": "Holier Than Thou? No Large Partisan Gaps in the Consumption of Pornography Online",
       "primary_resource": "primary",
       "resources": [
         {
@@ -4844,9 +4851,9 @@
         "text_type": "summary"
       },
       "coauthors": [
-        "Jon Krosnick",
         "Tobias Stark",
-        "Floor van Maaren"
+        "Floor van Maaren",
+        "Jon Krosnick"
       ],
       "publication": [
         {
@@ -4857,7 +4864,8 @@
         },
         ", 51(2), 605–631, 2022."
       ],
-      "publication_url": "https://doi.org/10.1177/0049124119875959"
+      "publication_url": "https://doi.org/10.1177/0049124119875959",
+      "site_author_position": 4
     },
     {
       "id": "what-and-who-is-on-network-television",
@@ -5185,7 +5193,7 @@
     {
       "id": "deliberative-distortions-homogenization-polarization-and-domination-in-small-group-deliberations",
       "kind": "paper",
-      "title": "Deliberative Distortions? Homogenization, Polarization, and Domination in Small Group Deliberations",
+      "title": "Deliberative Distortions? Homogenization, Polarization, and Domination in Small Group Discussions",
       "primary_resource": "primary",
       "resources": [
         {
@@ -5234,8 +5242,8 @@
       },
       "coauthors": [
         "Robert Luskin",
-        "Kyu Hahn",
-        "James Fishkin"
+        "James Fishkin",
+        "Kyu Hahn"
       ],
       "publication": [
         {
@@ -5246,7 +5254,8 @@
         },
         ". 52(3), 1205–1225, 2022."
       ],
-      "publication_url": "https://doi.org/10.1017/S0007123421000168"
+      "publication_url": "https://doi.org/10.1017/S0007123421000168",
+      "site_author_position": 2
     },
     {
       "id": "steadier-not-closer-separating-convergence-from-crystallization-in-deliberative-polls",
@@ -5386,7 +5395,8 @@
         },
         ". 26(7), 1299–1317, 2019."
       ],
-      "publication_url": "https://doi.org/10.1080/13510347.2019.1629906"
+      "publication_url": "https://doi.org/10.1080/13510347.2019.1629906",
+      "site_author_position": 2
     },
     {
       "id": "problem-solving",
@@ -5704,7 +5714,8 @@
         },
         ", 700(1), 41–54, 2022."
       ],
-      "publication_url": "https://doi.org/10.1177/00027162221098020"
+      "publication_url": "https://doi.org/10.1177/00027162221098020",
+      "site_author_position": 6
     },
     {
       "id": "revisiting-a-natural-experiment-do-legislators-with-daughters-vote-more-liberally-on-women-s-issues",
@@ -5808,7 +5819,8 @@
         },
         ", 1(3), 506–516, 2023."
       ],
-      "publication_url": "https://doi.org/10.1086/724744"
+      "publication_url": "https://doi.org/10.1086/724744",
+      "site_author_position": 3
     },
     {
       "id": "missing-women-on-global-streets",
@@ -6563,7 +6575,8 @@
         },
         ", 63, 101877, 2020."
       ],
-      "publication_url": "https://doi.org/10.1016/j.ejpoleco.2020.101877"
+      "publication_url": "https://doi.org/10.1016/j.ejpoleco.2020.101877",
+      "site_author_position": 2
     },
     {
       "id": "don-t-expose-yourself-discretionary-exposure-to-political-information",
@@ -6669,7 +6682,7 @@
         },
         ". 2018."
       ],
-      "publication_url": "https://doi.org/10.1093/acrefore/9780190228637.013.421"
+      "publication_url": "https://doi.org/10.1093/acrefore/9780190228637.013.39"
     },
     {
       "id": "the-good-nyt-provision-of-apolitical-news-in-the-new-york-times",
@@ -6894,7 +6907,7 @@
     {
       "id": "you-cannot-be-serious-the-impact-of-accuracy-incentives-on-partisan-bias",
       "kind": "paper",
-      "title": "You Cannot be Serious: The Impact of Accuracy Incentives on Partisan Bias",
+      "title": "You Cannot be Serious: The Impact of Accuracy Incentives on Partisan Bias in Reports of Economic Perceptions",
       "primary_resource": "primary",
       "resources": [
         {
@@ -7026,7 +7039,8 @@
         },
         " 10(4), 489–518, 2015."
       ],
-      "publication_url": "https://doi.org/10.1561/100.00014127"
+      "publication_url": "https://doi.org/10.1561/100.00014127",
+      "site_author_position": 2
     },
     {
       "id": "motivated-responding-in-studies-of-factual-learning",
@@ -7225,7 +7239,8 @@
         },
         ", 18(1), 131–151, 2023."
       ],
-      "publication_url": "https://doi.org/10.1561/100.00020178"
+      "publication_url": "https://doi.org/10.1561/100.00020178",
+      "site_author_position": 2
     },
     {
       "id": "the-waters-of-casablanca-on-political-misinformation",
@@ -7409,7 +7424,7 @@
     {
       "id": "misinformed-about-the-affordable-care-act-leveraging-certainty-to-assess-the-prevalence-of-misinformation",
       "kind": "paper",
-      "title": "Misinformed About the Affordable Care Act? Leveraging Certainty to Assess the Prevalence of Misinformation",
+      "title": "Misinformed About the Affordable Care Act? Leveraging Certainty to Assess the Prevalence of Misperceptions",
       "primary_resource": "primary",
       "resources": [
         {
@@ -7490,7 +7505,8 @@
         " 65(4): 660–673, 2015",
         "."
       ],
-      "publication_url": "https://doi.org/10.1111/jcom.12165"
+      "publication_url": "https://doi.org/10.1111/jcom.12165",
+      "site_author_position": 2
     },
     {
       "id": "guessing-and-forgetting-a-latent-class-model-for-measuring-learning",
@@ -7600,7 +7616,8 @@
         },
         ". 24(2): 226–242, 2016."
       ],
-      "publication_url": "https://doi.org/10.1093/pan/mpw010"
+      "publication_url": "https://doi.org/10.1093/pan/mpw010",
+      "site_author_position": 2
     },
     {
       "id": "measuring-learning-in-informative-processes",
@@ -7666,7 +7683,7 @@
     {
       "id": "a-measurement-gap-effect-of-the-survey-instrument-and-scoring-on-the-partisan-knowledge-gap",
       "kind": "paper",
-      "title": "A Measurement Gap? Effect of the Survey Instrument and Scoring on the Partisan Knowledge Gap",
+      "title": "A Measurement Gap? Effect of Survey Instrument and Scoring on the Partisan Knowledge Gap",
       "primary_resource": "primary",
       "resources": [
         {
@@ -7720,7 +7737,8 @@
         },
         ", 89(3), 812–836, 2025."
       ],
-      "publication_url": "https://doi.org/10.1093/poq/nfaf044"
+      "publication_url": "https://doi.org/10.1093/poq/nfaf044",
+      "site_author_position": 2
     },
     {
       "id": "an-unclear-gap-how-vague-response-options-produce-partisan-knowledge-gaps",
@@ -7783,7 +7801,7 @@
     {
       "id": "measuring-perceptions-of-numerical-strength-of-salient-and-stereotypical-groups",
       "kind": "paper",
-      "title": "Measuring Perceptions of Numerical Strength of Salient and Stereotypical Groups",
+      "title": "Measuring Perceptions of Shares of Groups",
       "primary_resource": "primary",
       "resources": [
         {
@@ -7853,7 +7871,8 @@
         },
         " 2018. University of Texas Press."
       ],
-      "publication_url": "https://doi.org/10.7560/314555-006"
+      "publication_url": "https://doi.org/10.7560/314555-006",
+      "site_author_position": 2
     },
     {
       "id": "streetsense-learning-from-google-street-view",
@@ -9228,7 +9247,8 @@
       ],
       "publication": [
         "arXiv:2304.10660, 2023."
-      ]
+      ],
+      "site_author_position": 2
     },
     {
       "id": "predicting-out-of-home-placement",
