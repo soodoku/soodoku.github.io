@@ -96,7 +96,6 @@ def validate_catalog(catalog, root=ROOT):
 
         nodes(entry["summary"])
         nodes(entry["description"])
-        nodes(entry.get("publication", []))
         for section_block in entry.get("details", []):
             nodes(section_block["body"])
         if "publication_url" in entry and "publication" not in entry:
@@ -241,7 +240,7 @@ def entry_summary(entry, entries, url_prefix=""):
     if coauthors := entry.get("coauthors"):
         metadata += f"<br>With {html.escape(credit(coauthors))}."
     if publication := entry.get("publication"):
-        pub_html = rich_text(publication, entry, url_prefix=url_prefix)
+        pub_html = rich_text(publication_nodes(publication), entry)
         if pub_url := entry.get("publication_url"):
             href = html.escape(pub_url, quote=True)
             pub_html = f'<a href="{href}" target="_blank">{pub_html}</a>'
@@ -311,41 +310,37 @@ def entry_page_url(entry):
     return f"{RESEARCH_URL}{entry['id']}/"
 
 
+def publication_nodes(pub):
+    """Rich-text citation line for a structured publication record."""
+    if pub.get("type") == "preprint":
+        return [f"arXiv:{pub['arxiv']}, {pub.get('note', pub['year'])}."]
+    venue = {"tag": "i", "children": [pub["venue"]]}
+    parts = []
+    if "volume" in pub:
+        parts.append(pub["volume"] + (f"({pub['issue']})" if "issue" in pub else ""))
+    if "pages" in pub:
+        parts.append(pub["pages"])
+    parts.append(str(pub["year"]))
+    tail = "".join(f", {part}" for part in parts) + "."
+    if "publisher" in pub and pub.get("type") == "chapter":
+        tail += f" {pub['publisher']}."
+    return (["In "] if pub.get("type") == "chapter" else []) + [venue, tail]
+
+
 def parse_publication(entry):
-    """Extract venue, volume, number, pages, and year from entry['publication']."""
-    pub = entry.get("publication", [])
+    """Venue, volume, number, pages ('--' range) and year of the publication."""
+    pub = entry.get("publication")
     if not pub:
         return {}
-    full = plain_text(pub, entry)
-    years = re.findall(r"\b(19\d\d|20\d\d)\b", full)
-    year = years[-1] if years else ""
-    venue = ""
-    for node in pub:
-        if isinstance(node, dict) and node.get("tag") == "i":
-            venue = plain_text(node.get("children", []), entry).strip(" .,:")
-            venue = re.sub(r",?\s*(19\d\d|20\d\d)\.?$", "", venue).strip(" .,:")
-            break
-    info = {}
-    if venue:
-        info["venue"] = venue
-    if year:
-        info["year"] = year
-    vol_issue_pages = re.search(
-        r"\b(\d+)\s*\(([^)]+)\)\s*[,:]\s*(\d+[–-]\d+|\d+)\b", full
-    )
-    if vol_issue_pages:
-        info["volume"] = vol_issue_pages.group(1)
-        info["number"] = vol_issue_pages.group(2)
-        info["pages"] = vol_issue_pages.group(3).replace("–", "--")
-    else:
-        vol_pages = re.search(r"\b(\d+)\s*[,:]\s*(\d+[–-]\d+|\d{4,})\b", full)
-        if vol_pages and vol_pages.group(1) != year:
-            info["volume"] = vol_pages.group(1)
-            info["pages"] = vol_pages.group(2).replace("–", "--")
-        else:
-            vol_only = re.search(r",\s*(\d+)\s*,\s*(?:19|20)\d\d", full)
-            if vol_only:
-                info["volume"] = vol_only.group(1)
+    info = {"year": str(pub["year"])}
+    if pub.get("type") != "preprint":
+        info["venue"] = pub["venue"]
+    if "volume" in pub:
+        info["volume"] = pub["volume"]
+    if "issue" in pub:
+        info["number"] = pub["issue"]
+    if "pages" in pub:
+        info["pages"] = pub["pages"].replace("–", "--")
     return info
 
 
@@ -359,6 +354,14 @@ def extract_doi(entry):
     pub_url = entry.get("publication_url", "")
     match = re.match(r"^https?://(?:dx\.)?doi\.org/(.+)$", pub_url)
     return match.group(1) if match else ""
+
+
+BIBTEX_TYPES = {
+    "article": ("article", "journal"),
+    "conference": ("inproceedings", "booktitle"),
+    "chapter": ("incollection", "booktitle"),
+    "encyclopedia": ("incollection", "booktitle"),
+}
 
 
 def format_bibtex(entry):
@@ -375,15 +378,20 @@ def format_bibtex(entry):
     )
     key_word = re.sub(r"[^a-z0-9]", "", entry["id"].split("-")[0]) or "work"
     cite_key = f"sood{year or ''}{key_word}"
-    entry_type = (
-        "article" if venue else ("software" if entry["kind"] == "software" else "misc")
-    )
+    kind = entry.get("publication", {}).get("type", "article")
+    entry_type, venue_field = BIBTEX_TYPES[kind] if venue else (None, None)
+    if not entry_type:
+        entry_type = "software" if entry["kind"] == "software" else "misc"
     fields = [
         ("author", authors),
         ("title", "{" + entry["title"] + "}"),
     ]
     if venue:
-        fields.append(("journal", venue))
+        fields.append((venue_field, venue))
+    if publisher := entry.get("publication", {}).get("publisher"):
+        fields.append(("publisher", publisher))
+    if arxiv := entry.get("publication", {}).get("arxiv"):
+        fields.extend([("eprint", arxiv), ("archiveprefix", "arXiv")])
     if "volume" in pub_info:
         fields.append(("volume", pub_info["volume"]))
     if "number" in pub_info:
@@ -408,10 +416,114 @@ def format_plain_citation(entry):
     year_part = f" ({year})." if year else "."
     title = entry["title"]
     pub_text = (
-        " " + plain_text(entry["publication"], entry) if "publication" in entry else ""
+        " " + plain_text(publication_nodes(entry["publication"]), entry)
+        if "publication" in entry
+        else ""
     )
     url = entry.get("publication_url") or entry_page_url(entry)
     return f'{authors}{year_part} "{title}."{pub_text} {url}'
+
+
+CATALOG_URL = (
+    "https://github.com/soodoku/soodoku.github.io/blob/main/research/catalog.json"
+)
+CFF_TYPES = {
+    "article": "article",
+    "conference": "conference-paper",
+    "chapter": "generic",
+    "encyclopedia": "encyclopedia",
+    "preprint": "article",
+}
+GITHUB_REPO = re.compile(r"^https://github\.com/([^/]+/[^/]+?)/?$")
+
+
+def cff_person(name, indent):
+    tokens = name.split()
+    given = [tokens[0]]
+    particles = []
+    for token in tokens[1:-1]:
+        (particles if token[0].islower() else given).append(token)
+    fields = [("given-names", " ".join(given))]
+    if particles:
+        fields.append(("name-particle", " ".join(particles)))
+    fields.append(("family-names", tokens[-1]))
+    pad = " " * indent
+    return [
+        f"{pad}{'- ' if i == 0 else '  '}{key}: {json.dumps(value, ensure_ascii=False)}"
+        for i, (key, value) in enumerate(fields)
+    ]
+
+
+def format_cff(entry, repo):
+    """Render a CITATION.cff that cites the entry's publication."""
+
+    def scalar(value):
+        return json.dumps(value, ensure_ascii=False)
+
+    pub_info = parse_publication(entry)
+    authors = entry_authors(entry)
+    pub = entry["publication"]
+    kind = pub.get("type", "article")
+    pub_url = entry.get("publication_url", "")
+    arxiv = pub.get("arxiv")
+    doi = extract_doi(entry) or (f"10.48550/arXiv.{arxiv}" if arxiv else "")
+    lines = [
+        f"# Generated from {CATALOG_URL}",
+        "# Edit the catalog, not this file.",
+        "cff-version: 1.2.0",
+        "message: If you use these materials, please cite the paper.",
+        f"title: {scalar('Replication materials for: ' + entry['title'])}",
+        "authors:",
+        *[line for name in authors for line in cff_person(name, 2)],
+        f"repository-code: {scalar('https://github.com/' + repo)}",
+        f"url: {scalar(entry_page_url(entry))}",
+        "preferred-citation:",
+        f"  type: {CFF_TYPES[kind]}",
+        f"  title: {scalar(entry['title'])}",
+        "  authors:",
+        *[line for name in authors for line in cff_person(name, 4)],
+    ]
+    if kind in ("article", "preprint"):
+        lines.append(f"  journal: {scalar(pub['venue'])}")
+    else:
+        lines.append(f"  collection-title: {scalar(pub['venue'])}")
+    if kind == "chapter":
+        lines.append("  collection-type: book")
+    if "publisher" in pub:
+        lines.append("  publisher:")
+        lines.append(f"    name: {scalar(pub['publisher'])}")
+    if "volume" in pub_info:
+        lines.append(f"  volume: {scalar(pub_info['volume'])}")
+    if "number" in pub_info:
+        lines.append(f"  issue: {scalar(pub_info['number'])}")
+    if "pages" in pub_info:
+        pages = pub_info["pages"].split("--")
+        lines.append(f"  start: {scalar(pages[0])}")
+        if len(pages) > 1:
+            lines.append(f"  end: {scalar(pages[1])}")
+    if year := pub_info.get("year"):
+        lines.append(f"  year: {int(year)}")
+    if doi:
+        lines.append(f"  doi: {scalar(doi)}")
+    lines.append(f"  url: {scalar(pub_url or entry_page_url(entry))}")
+    return "\n".join(lines) + "\n"
+
+
+def citation_files(catalog):
+    """Map each published paper's replication repository to its CITATION.cff."""
+    files = {}
+    for entry in catalog["entries"]:
+        if entry["kind"] != "paper" or "publication" not in entry:
+            continue
+        for resource in entry["resources"]:
+            match = GITHUB_REPO.match(resource.get("url", ""))
+            if resource.get("role") != "replication" or not match:
+                continue
+            repo = match.group(1)
+            if repo in files:
+                raise ValueError(f"{repo} replicates more than one publication")
+            files[repo] = format_cff(entry, repo)
+    return files
 
 
 def render_scholar_meta(entry):
@@ -428,7 +540,12 @@ def render_scholar_meta(entry):
     if year:
         tags.append(meta("citation_publication_date", year))
     if venue:
-        tags.append(meta("citation_journal_title", venue))
+        kind = entry["publication"].get("type", "article")
+        key = {
+            "conference": "citation_conference_title",
+            "chapter": "citation_inbook_title",
+        }.get(kind, "citation_journal_title")
+        tags.append(meta(key, venue))
     if "volume" in pub_info:
         tags.append(meta("citation_volume", pub_info["volume"]))
     if "number" in pub_info:
@@ -848,7 +965,7 @@ def render_llms_txt(catalog, _template=None):
         if coauthors := entry.get("coauthors"):
             meta.append(f"With {credit(coauthors)}.")
         if publication := entry.get("publication"):
-            meta.append(plain_text(publication, entry))
+            meta.append(plain_text(publication_nodes(publication), entry))
         extras = [
             f"[{r['label']}]({absolute_url(r['url'])})"
             for r in entry["resources"]

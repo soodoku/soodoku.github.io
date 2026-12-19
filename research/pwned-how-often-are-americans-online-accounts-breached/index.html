@@ -25,9 +25,9 @@
 	<meta name="citation_author" content="Gaurav Sood" />
 	<meta name="citation_author" content="Ken Cor" />
 	<meta name="citation_publication_date" content="2019" />
-	<meta name="citation_journal_title" content="ACM Web Science Conference" />
-	<meta name="citation_volume" content="293" />
-	<meta name="citation_firstpage" content="2019" />
+	<meta name="citation_conference_title" content="Proceedings of the 10th ACM Conference on Web Science" />
+	<meta name="citation_firstpage" content="289" />
+	<meta name="citation_lastpage" content="292" />
 	<meta name="citation_doi" content="10.1145/3292522.3326046" />
 	<meta name="citation_public_url" content="https://doi.org/10.1145/3292522.3326046" />
 	<meta name="citation_pdf_url" content="https://gsood.com/research/papers/pwned.pdf" />
@@ -78,21 +78,20 @@
   <main class="content">
     <article id="research" class="entry-page">
       <p class="entry-breadcrumb"><a href="/research/#online-safety">&larr; <span class="catalog-heading">Online Privacy <span class="minor-word">and</span> Security</span></a></p>
-      <div class="entry-meta"><a href="/research/papers/pwned.pdf" target="_blank" class="entry-title">Pwned: The Risk of Exposure From Data Breaches</a><br>With Ken Cor.<br><a href="https://doi.org/10.1145/3292522.3326046" target="_blank"><i>ACM Web Science Conference</i>, 289–293, 2019.</a><br><span class="entry-icon">🗃</span><a href="https://github.com/themains/pwned_survey/">Replication Materials</a> · <a href="/research/papers/pwned_si.pdf" target="_blank">Supporting Information</a><span class="supporting-row"><span class="supporting-label">Related:</span> <span class="supporting-items" role="list"><span class="supporting-item" role="listitem"><a href="https://rud.is/b/2018/07/29/ggplot-doodling-with-hibp-breaches/">Bob Rudis Analyzes Exposure by Breach</a></span>; <span class="supporting-item" role="listitem"><a href="https://github.com/themains/pwned_voters">I Have Been Pwned: Evidence from the Florida Voter Registration Data</a></span></span></span></div>
+      <div class="entry-meta"><a href="/research/papers/pwned.pdf" target="_blank" class="entry-title">Pwned: The Risk of Exposure From Data Breaches</a><br>With Ken Cor.<br><a href="https://doi.org/10.1145/3292522.3326046" target="_blank"><i>Proceedings of the 10th ACM Conference on Web Science</i>, 289–292, 2019.</a><br><span class="entry-icon">🗃</span><a href="https://github.com/themains/pwned_survey/">Replication Materials</a> · <a href="/research/papers/pwned_si.pdf" target="_blank">Supporting Information</a><span class="supporting-row"><span class="supporting-label">Related:</span> <span class="supporting-items" role="list"><span class="supporting-item" role="listitem"><a href="https://rud.is/b/2018/07/29/ggplot-doodling-with-hibp-breaches/">Bob Rudis Analyzes Exposure by Breach</a></span>; <span class="supporting-item" role="listitem"><a href="https://github.com/themains/pwned_voters">I Have Been Pwned: Evidence from the Florida Voter Registration Data</a></span></span></span></div>
       <div class="abstract">We looked up one email address for each of 5,000 U.S. adults in the July 2018 Have I Been Pwned database. At least one record appeared for 82.84% of the sample. After excluding spam lists, 71.78% still had a recorded exposure. Both figures describe the email address we queried for each person.</div>
       <section class="entry-section">
         <h2><span class="catalog-heading">Which exposures count?</span></h2>
         <div class="entry-section-body"><p>Both rows use all 5,000 people. Each breach record pairs one person’s email with one breach. Repeated copies of the same record count once.</p><table><thead><tr><th>Records counted</th><th>People with a match</th><th>Breach records</th><th>Records per person</th></tr></thead><tbody><tr><td>Any recorded exposure</td><td>4,142 (82.84%)</td><td>14,951</td><td>2.99</td></tr><tr><td>Excluding spam lists</td><td>3,589 (71.78%)</td><td>9,304</td><td>1.86</td></tr></tbody></table><p>Of the 5,000 people, 858 had no record, 553 appeared only on spam lists, and 3,589 appeared in at least one nonspam breach. Among those 3,589 people, there were 2.59 nonspam breaches per person.</p><p>Applying the 2019 analysis to the archived data gives 2.10 nonspam records per person. The calculation kept the 858 people with no records but dropped the 553 with only spam-list records. Restoring their zeros lowers the mean to 1.866. Removing 26 duplicate nonspam records brings it to 1.861. The reported share with any exposure, 82.84%, is the same in both versions.</p><a href="https://github.com/themains/pwned_survey/blob/master/results/totals.csv">Exposure counts and denominators</a></div>
       </section>
       <section class="citation-section">
-        <p class="citation-text"><span class="supporting-label">Cite:</span> Gaurav Sood and Ken Cor (2019). &quot;Pwned: The Risk of Exposure From Data Breaches.&quot; ACM Web Science Conference, 289–293, 2019. https://doi.org/10.1145/3292522.3326046</p>
+        <p class="citation-text"><span class="supporting-label">Cite:</span> Gaurav Sood and Ken Cor (2019). &quot;Pwned: The Risk of Exposure From Data Breaches.&quot; Proceedings of the 10th ACM Conference on Web Science, 289–292, 2019. https://doi.org/10.1145/3292522.3326046</p>
         <div class="bibtex-header"><span class="supporting-label">BibTeX:</span> <button type="button" class="copy-btn">Copy</button></div>
-        <pre class="bibtex-block"><code>@article{sood2019pwned,
+        <pre class="bibtex-block"><code>@inproceedings{sood2019pwned,
   author = {Gaurav Sood and Ken Cor},
   title = {{Pwned: The Risk of Exposure From Data Breaches}},
-  journal = {ACM Web Science Conference},
-  volume = {293},
-  pages = {2019},
+  booktitle = {Proceedings of the 10th ACM Conference on Web Science},
+  pages = {289--292},
   year = {2019},
   doi = {10.1145/3292522.3326046},
   url = {https://doi.org/10.1145/3292522.3326046}

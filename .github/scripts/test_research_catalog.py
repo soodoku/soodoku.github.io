@@ -304,10 +304,7 @@ class CatalogTests(unittest.TestCase):
 
     def test_coauthors_publication_and_relationships_render(self):
         self.entry["coauthors"] = ["First Author", "Second Author"]
-        self.entry["publication"] = [
-            {"tag": "i", "children": ["A & B"]},
-            ", 2026.",
-        ]
+        self.entry["publication"] = {"venue": "A & B", "year": 2026}
         related = self.catalog["entries"][1]
         self.entry["related_entries"] = [related["id"]]
         generated = render(self.catalog, LIST)
@@ -331,7 +328,7 @@ class CatalogTests(unittest.TestCase):
 
     def test_metadata_precedes_resources_and_is_not_repeated_in_related_links(self):
         self.entry["coauthors"] = ["Test Collaborator"]
-        self.entry["publication"] = ["Test Journal, 2026."]
+        self.entry["publication"] = {"venue": "Test Journal", "year": 2026}
         self.entry["summary"] = [
             {"resource": self.entry["primary_resource"]},
             {"tag": "br"},
@@ -340,7 +337,7 @@ class CatalogTests(unittest.TestCase):
         self.catalog["entries"][1]["related_entries"] = [self.entry["id"]]
         generated = render(self.catalog, LIST)
         self.assertIn(
-            "</a><br>With Test Collaborator.<br>Test Journal, 2026."
+            "</a><br>With Test Collaborator.<br><i>Test Journal</i>, 2026."
             "<br>Supporting resources",
             generated,
         )
@@ -349,10 +346,11 @@ class CatalogTests(unittest.TestCase):
     def test_solo_entry_has_no_credit_line(self):
         self.entry.pop("coauthors", None)
         self.entry["summary"] = [{"resource": self.entry["primary_resource"]}]
-        self.entry["publication"] = ["Test Journal, 2026."]
+        self.entry["publication"] = {"venue": "Test Journal", "year": 2026}
         generated = render(self.catalog, LIST)
         self.assertIn(
-            f'{self.entry["title"]}</a><br>Test Journal, 2026.</summary>', generated
+            f'{self.entry["title"]}</a><br><i>Test Journal</i>, 2026.</summary>',
+            generated,
         )
         self.entry.pop("publication")
         generated = render(self.catalog, LIST)
@@ -396,10 +394,153 @@ class CatalogTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "collaborator names"):
                     validate_catalog(self.catalog)
 
-    def test_publication_resource_references_are_validated(self):
-        self.entry["publication"] = [{"resource": "missing"}]
-        with self.assertRaisesRegex(ValueError, "Unknown inline resource"):
-            validate_catalog(self.catalog)
+    def test_schema_requires_structured_publications(self):
+        schema = json.loads((ROOT / "research/catalog.schema.json").read_text())
+        validator = Draft202012Validator(schema)
+        cases = [
+            ["Journal, 2026."],
+            {"venue": "Journal"},
+            {"venue": "Journal", "year": 2026, "pages": "1-20"},
+            {"type": "preprint", "venue": "arXiv", "year": 2026},
+            {"venue": "Journal", "year": 2026, "arxiv": "2304.10660"},
+        ]
+        for publication in cases:
+            with self.subTest(publication=publication):
+                self.entry["publication"] = publication
+                with self.assertRaises(ValidationError):
+                    validator.validate(self.catalog)
+
+    def test_publication_lines_follow_type(self):
+        cases = [
+            (
+                {
+                    "venue": "J",
+                    "volume": "13",
+                    "issue": "1",
+                    "pages": "1–20",
+                    "year": 2025,
+                },
+                "<i>J</i>, 13(1), 1–20, 2025.",
+            ),
+            ({"venue": "J", "volume": "4", "year": 2024}, "<i>J</i>, 4, 2024."),
+            (
+                {
+                    "type": "chapter",
+                    "venue": "Book",
+                    "pages": "71–90",
+                    "year": 2018,
+                    "publisher": "Press",
+                },
+                "In <i>Book</i>, 71–90, 2018. Press.",
+            ),
+            (
+                {
+                    "type": "preprint",
+                    "venue": "arXiv",
+                    "arxiv": "2304.10660",
+                    "year": 2023,
+                },
+                "arXiv:2304.10660, 2023.",
+            ),
+        ]
+        for publication, expected in cases:
+            with self.subTest(expected=expected):
+                self.entry["publication"] = publication
+                self.assertIn(expected, render(self.catalog, LIST))
+
+    def test_citations_use_structured_fields_and_author_order(self):
+        self.entry["coauthors"] = ["Ann Lee", "Floor van Maaren"]
+        self.entry["site_author_position"] = 2
+        self.entry["publication"] = {
+            "type": "conference",
+            "venue": "Proc & Co",
+            "pages": "289–292",
+            "year": 2019,
+        }
+        self.entry["publication_url"] = "https://doi.org/10.1/x"
+        bibtex = research_catalog.format_bibtex(self.entry)
+        self.assertTrue(bibtex.startswith("@inproceedings{"))
+        self.assertIn("author = {Ann Lee and Gaurav Sood and Floor van Maaren}", bibtex)
+        self.assertIn("booktitle = {Proc & Co}", bibtex)
+        self.assertIn("pages = {289--292}", bibtex)
+        meta = research_catalog.render_scholar_meta(self.entry)
+        self.assertIn('name="citation_conference_title" content="Proc &amp; Co"', meta)
+        self.assertIn('name="citation_firstpage" content="289"', meta)
+        self.assertIn('name="citation_lastpage" content="292"', meta)
+        self.assertLess(meta.index("Ann Lee"), meta.index("Gaurav Sood"))
+
+    def test_citation_files_cover_published_replication_repositories(self):
+        self.entry["kind"] = "paper"
+        self.entry["coauthors"] = ["Ann Lee", "Floor van Maaren"]
+        self.entry["site_author_position"] = 2
+        self.entry["publication"] = {
+            "venue": "Journal",
+            "volume": "61",
+            "issue": "1",
+            "pages": "5–20",
+            "year": 2017,
+        }
+        self.entry["publication_url"] = "https://doi.org/10.1111/ajps.12237"
+        self.entry["resources"] += [
+            {
+                "id": "rep",
+                "kind": "repository",
+                "role": "replication",
+                "url": "https://github.com/owner/rep/",
+                "label": "Replication Materials",
+            },
+            {
+                "id": "rel",
+                "kind": "repository",
+                "role": "related",
+                "url": "https://github.com/owner/rel",
+                "label": "Related",
+            },
+        ]
+        files = research_catalog.citation_files(self.catalog)
+        self.assertNotIn("owner/rel", files)
+        cff = files["owner/rep"]
+        self.assertIn("# Edit the catalog, not this file.", cff)
+        names = re.findall(r'family-names: "([^"]+)"', cff)
+        self.assertEqual(names, ["Lee", "Sood", "Maaren"] * 2)
+        self.assertIn('name-particle: "van"', cff)
+        for line in [
+            "  type: article",
+            '  journal: "Journal"',
+            '  volume: "61"',
+            '  issue: "1"',
+            '  start: "5"',
+            '  end: "20"',
+            "  year: 2017",
+            '  doi: "10.1111/ajps.12237"',
+        ]:
+            self.assertIn(line + "\n", cff)
+        self.entry["publication"] = {
+            "type": "preprint",
+            "venue": "arXiv",
+            "arxiv": "2304.10660",
+            "year": 2023,
+        }
+        self.entry.pop("publication_url")
+        cff = research_catalog.citation_files(self.catalog)["owner/rep"]
+        self.assertIn('  doi: "10.48550/arXiv.2304.10660"\n', cff)
+        self.entry.pop("publication")
+        self.assertNotIn("owner/rep", research_catalog.citation_files(self.catalog))
+
+    def test_repository_cannot_replicate_two_publications(self):
+        repo = {
+            "id": "rep",
+            "kind": "repository",
+            "role": "replication",
+            "url": "https://github.com/owner/rep",
+            "label": "Replication Materials",
+        }
+        for entry in self.catalog["entries"][:2]:
+            entry["kind"] = "paper"
+            entry["publication"] = {"venue": "Journal", "year": 2026}
+            entry["resources"].append(dict(repo))
+        with self.assertRaisesRegex(ValueError, "more than one publication"):
+            research_catalog.citation_files(self.catalog)
 
     def test_catalog_credits_use_only_structured_coauthors(self):
         def text(nodes):
