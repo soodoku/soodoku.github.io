@@ -1542,7 +1542,7 @@
     {
       "id": "partial-credit-diagnosing-proxy-covariates-with-validation-swaps",
       "kind": "paper",
-      "title": "Which Prediction Errors Matter? Finite Covariate-Correction Paths for Downstream Regression",
+      "title": "Do Individual Covariate Corrections Add Up?",
       "primary_resource": "manuscript",
       "resources": [
         {
@@ -1554,7 +1554,7 @@
           "source": {
             "repo": "finite-sample/swaps",
             "ref": "main",
-            "path": "validation_swaps.pdf"
+            "path": "ms/main.pdf"
           }
         },
         {
@@ -1585,12 +1585,12 @@
         }
       ],
       "description": [
-        "Correcting errors in machine-learned covariates can change a treatment-effect estimate in ways that separate corrections do not predict. Each correction changes the regression's adjustment for other variables, so its effect can depend on which errors have already been corrected. Existing methods use verified measurements to correct inference and guide validation. We study the joint effects of finite corrections on a fitted coefficient. Our diagnostic replaces sets of proxy covariates with verified values and compares the resulting refits with the sum of isolated correction effects. Exact least-squares identities locate the source of nonadditivity in changes to the regression's cross-product matrix. Correction paths describe how the coefficient moves as more measurements are corrected, and their dispersion describes how much the choice of correction set matters. Established Shapley methods attribute the endpoint change. Simulations illustrate these distinctions. Applications to housing and text-coded incivility compare refits with three additive approximations: isolated corrections track small random correction sets closely but misstate the full correction. The resulting diagnostic measures both the consequences of individual errors and the additional changes produced by correcting them together."
+        "When a regression uses predicted covariates, researchers with verified measurements can replace the predictions and refit the model. Can they predict the change in a coefficient by adding up the effects of correcting one row at a time? In two replication archives, isolated corrections track small random sets closely. At full correction their sum is 4.6 times the actual change in the housing income coefficient and understates the change in the Reddit incivility coefficient by 33%. The housing coefficient itself barely moves. Both the discrepancy and the size of the change matter for interpretation."
       ],
       "description_source": {
         "url": "papers/validation_swaps.pdf",
         "kind": "manuscript",
-        "reviewed_on": "2026-10-17",
+        "reviewed_on": "2026-12-21",
         "text_type": "summary"
       }
     },
