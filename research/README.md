@@ -181,6 +181,24 @@ only in the sync job. It does not approve PRs. PRs created using `GITHUB_TOKEN` 
 not trigger additional push/PR workflows; validation runs before the bot creates
 the PR. If fresh PR checks are required, close and reopen that PR manually.
 
+## Software titles and descriptions
+
+A software entry's `title` is the H1 of its repository's README, in the form
+`name: what it does`. Its optional `tagline` is one sentence used as the
+repository's GitHub description and, for a Python package, the `description`
+in pyproject.toml (the PyPI summary). The catalog is the source for both:
+
+```sh
+python .github/scripts/sync_repo_metadata.py                     # report drift
+python .github/scripts/sync_repo_metadata.py --set-descriptions  # also fix GitHub descriptions
+```
+
+The check covers entries that have a `tagline` and exits 1 on any difference.
+It needs an authenticated `gh` CLI. `--set-descriptions` sets GitHub
+descriptions directly; README and pyproject.toml changes go through a pull
+request in the package's repository. The **Sync papers** workflow runs the
+check on `main` in its own job, so drift does not block paper syncing.
+
 ## Local checks
 
 ```sh
