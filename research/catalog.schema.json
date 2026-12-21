@@ -196,6 +196,12 @@
           "type": "string",
           "minLength": 1
         },
+        "tagline": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 350,
+          "description": "One sentence for the code repository's GitHub description and the package's PyPI summary. sync_repo_metadata.py checks both copies against it."
+        },
         "primary_resource": {
           "type": "string",
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"

@@ -818,6 +818,7 @@
       "id": "stable-cart-lower-bootstrap-prediction-variance-cart",
       "kind": "software",
       "title": "stable-cart: Lower Bootstrap Prediction Variance CART",
+      "tagline": "Bootstrap audits of prediction instability for fitted models and model-building pipelines",
       "primary_resource": "primary",
       "resources": [
         {
@@ -841,7 +842,8 @@
     {
       "id": "calibre-probability-calibration",
       "kind": "software",
-      "title": "calibre: Probability Calibration and Evaluation",
+      "title": "calibre: probability calibration without flattening your scores",
+      "tagline": "Calibrate classifier probabilities in Python while keeping more distinct scores than isotonic regression; Brier and ECE checks",
       "primary_resource": "primary",
       "resources": [
         {
@@ -866,6 +868,7 @@
       "id": "fairlex-leximin-calibration",
       "kind": "software",
       "title": "fairlex: leximin calibration",
+      "tagline": "Calibrate survey weights when targets conflict: make the worst percentage miss across margins as small as possible",
       "primary_resource": "primary",
       "resources": [
         {
@@ -977,7 +980,8 @@
     {
       "id": "streamcal-streaming-probability-calibration",
       "kind": "software",
-      "title": "streamcal: Streaming Probability Calibration",
+      "title": "streamcal: calibrate probabilities as outcomes arrive",
+      "tagline": "Keep a deployed model's probabilities calibrated as outcomes arrive, without storing prediction history",
       "primary_resource": "primary",
       "resources": [
         {
@@ -1046,7 +1050,8 @@
     {
       "id": "setjoin-record-linkage-that-preserves-group-structure",
       "kind": "software",
-      "title": "setjoin: Record Linkage That Preserves Group Structure",
+      "title": "setjoin: record linkage that keeps groups together",
+      "tagline": "Record linkage that keeps groups together: match people while keeping households or schools intact",
       "primary_resource": "primary",
       "resources": [
         {
@@ -1070,7 +1075,8 @@
     {
       "id": "tether-high-precision-record-linkage",
       "kind": "software",
-      "title": "preclink: High-Precision Record Linkage",
+      "title": "preclink: record linkage with precision first",
+      "tagline": "High-precision record linkage in Python: a pipeline to block, score and match records across files",
       "primary_resource": "primary",
       "resources": [
         {
@@ -1094,7 +1100,8 @@
     {
       "id": "bloomjoin-bloom-filter-based-joins",
       "kind": "software",
-      "title": "bloomjoin: Bloom Filter Based Joins",
+      "title": "bloomjoin: faster joins of a large table to a small lookup table",
+      "tagline": "Faster, lower-memory joins in R when joining a large table to a small lookup table, using Bloom filters",
       "primary_resource": "primary",
       "resources": [
         {
@@ -1228,7 +1235,8 @@
     {
       "id": "geo-sampling-sampling-randomly-from-the-streets",
       "kind": "software",
-      "title": "geo-sampling: Sampling Randomly From the Streets",
+      "title": "geo-sampling: randomly sample locations on streets",
+      "tagline": "Draw random samples of street locations in any region from OpenStreetMap, for field surveys",
       "primary_resource": "primary",
       "resources": [
         {
@@ -1273,7 +1281,8 @@
     {
       "id": "allocator-optimal-itineraries-for-spatially-distributed-tasks",
       "kind": "software",
-      "title": "allocator: Optimal Itineraries For Spatially Distributed Tasks",
+      "title": "allocator: divide field locations into balanced zones and short routes",
+      "tagline": "Plan field visits in Python: divide locations into balanced zones, find short routes, and assign them to workers",
       "primary_resource": "primary",
       "resources": [
         {
@@ -1318,7 +1327,8 @@
     {
       "id": "reporoulette-randomly-sample-github-repositories",
       "kind": "software",
-      "title": "reporoulette: Randomly Sample GitHub Repositories",
+      "title": "RepoRoulette: random samples of public GitHub repositories and activity",
+      "tagline": "Draw random samples of public GitHub repositories and activity, from repository inventories or GH Archive",
       "primary_resource": "primary",
       "resources": [
         {
@@ -1669,7 +1679,8 @@
     {
       "id": "incline-estimate-trend-at-a-particular-point-in-time-in-a-noisy-time-series",
       "kind": "software",
-      "title": "incline: Estimate Trend at a Particular Point in Time in a Noisy Time Series",
+      "title": "incline: estimate the local trend in a noisy time series",
+      "tagline": "Estimate Local Trend in a Noisy Time Series",
       "primary_resource": "primary",
       "resources": [
         {
@@ -1693,7 +1704,8 @@
     {
       "id": "analytic-hessian-bandwidth-selection",
       "kind": "software",
-      "title": "hbw: Bandwidth Selection for Kernel Density Estimation and Regression",
+      "title": "hbw: bandwidth selection for kernel density estimation and regression",
+      "tagline": "Fast cross-validated bandwidth selection in Python for kernel density estimation and Nadaraya-Watson regression",
       "primary_resource": "primary",
       "resources": [
         {
@@ -1734,7 +1746,8 @@
     {
       "id": "a-lightweight-als-solver-for-iterative-gls",
       "kind": "software",
-      "title": "A Lightweight ALS Solver for Iterative GLS",
+      "title": "alsgls: GLS for many equations with a low-rank covariance",
+      "tagline": "Feasible GLS for large covariance matrices, using a low-rank factor model fit by alternating least squares",
       "primary_resource": "primary",
       "resources": [
         {
@@ -1758,7 +1771,8 @@
     {
       "id": "optimal-classification-cutoffs-for-f1-score-etc",
       "kind": "software",
-      "title": "Optimal Classification Cutoffs for F1-score, etc.",
+      "title": "optimal-classification-cutoffs: choose the cutoff that maximizes F1 or minimizes cost",
+      "tagline": "Choose classification cutoffs that maximize F1 or another metric, or minimize a cost matrix, from validation data",
       "primary_resource": "primary",
       "resources": [
         {
@@ -1782,7 +1796,8 @@
     {
       "id": "pyppur-projection-pursuit-dimension-reduction-with-reconstruction-loss",
       "kind": "software",
-      "title": "pyppur: Projection Pursuit Dimension Reduction With Reconstruction Loss",
+      "title": "pyppur: projection pursuit for dimensionality reduction",
+      "tagline": "Projection pursuit dimensionality reduction in Python, minimizing reconstruction loss or distance distortion",
       "primary_resource": "primary",
       "resources": [
         {
@@ -2092,7 +2107,8 @@
     {
       "id": "piedomains-predict-the-kind-of-content-hosted-by-a-domain",
       "kind": "software",
-      "title": "piedomains: Predict the Kind of Content Hosted by a Domain",
+      "title": "piedomains: what is this website about?",
+      "tagline": "Classify what a website is about from its domain and homepage text: 44 categories with calibrated probabilities",
       "primary_resource": "primary",
       "resources": [
         {
@@ -2313,7 +2329,8 @@
     {
       "id": "know-your-ip",
       "kind": "software",
-      "title": "Know Your IP",
+      "title": "Know Your IP: location, blocklist and scan data for lists of IP addresses",
+      "tagline": "Look up location, blocklist status, Shodan and Censys results for lists of IP addresses, within API rate limits",
       "primary_resource": "primary",
       "resources": [
         {
@@ -2346,7 +2363,8 @@
       "id": "piinata",
       "kind": "software",
       "software_type": "package",
-      "title": "piinata: Find Personal Data in Research Files",
+      "title": "piinata: find personal data in research files before you share them",
+      "tagline": "Find likely personal data in research files before they are shared",
       "first_published": "2026-11-14",
       "primary_resource": "primary",
       "resources": [
@@ -2394,6 +2412,7 @@
       "id": "virustotal-r-client-for-the-virustotal-public-api-2-0",
       "kind": "software",
       "title": "virustotal: R Client for the VirusTotal API v3",
+      "tagline": "R client for the VirusTotal API v3: file, URL, domain and IP reports and scans",
       "primary_resource": "primary",
       "resources": [
         {
@@ -2477,7 +2496,8 @@
     {
       "id": "rmcp-r-mcp-community-server",
       "kind": "software",
-      "title": "rmcp: R MCP Community Server",
+      "title": "rmcp: run R statistical analyses from an AI assistant",
+      "tagline": "Model Context Protocol (MCP) server that lets AI assistants run statistical analyses in R: regressions, tests, forecasts",
       "primary_resource": "primary",
       "resources": [
         {
@@ -2507,7 +2527,8 @@
     {
       "id": "statqa-extract-multimodal-stats-q-a-from-tables-with-provenance",
       "kind": "software",
-      "title": "statqa: Extract Multimodal Stats Q/A from Tables With Provenance",
+      "title": "statqa: extract multimodal stats Q/A from tables with provenance",
+      "tagline": "Turn a table into plain-language statistical facts and Q&A pairs with provenance, for RAG and LLM training data",
       "primary_resource": "primary",
       "resources": [
         {
@@ -2534,6 +2555,7 @@
       "id": "lost-years-expected-number-of-years-lost",
       "kind": "software",
       "title": "Lost Years: Expected Number of Years Lost",
+      "tagline": "Compute expected years of life lost by joining your data to SSA, HLD and WHO life tables",
       "primary_resource": "primary",
       "resources": [
         {
@@ -2609,7 +2631,8 @@
     {
       "id": "indicate-transliterate-indic-languages-to-english",
       "kind": "software",
-      "title": "indicate: Transliterate Indic Languages to English",
+      "title": "indicate: transliterate Indic languages to English with PyTorch and LLMs",
+      "tagline": "Transliterate between English and 12+ Indic languages with a word table, a local model or an LLM",
       "primary_resource": "primary",
       "resources": [
         {
@@ -2641,7 +2664,8 @@
     {
       "id": "layoutlens-ai-assisted-ui-testing",
       "kind": "software",
-      "title": "layoutlens: AI-Assisted UI Testing",
+      "title": "layoutlens: measured UI regressions",
+      "tagline": "Find UI layout regressions: compare page versions element by element and report measured changes and CSS causes",
       "primary_resource": "primary",
       "resources": [
         {
@@ -2701,7 +2725,8 @@
     {
       "id": "adjacent-related-repositories-recommender",
       "kind": "software",
-      "title": "adjacent — Related Repositories Recommender",
+      "title": "adjacent: help readers find your related repositories",
+      "tagline": "GitHub Action that adds a list of your related repositories to your README",
       "primary_resource": "primary",
       "resources": [
         {
@@ -2730,7 +2755,8 @@
     {
       "id": "advertiser-promote-your-github-repositories-on-bluesky",
       "kind": "software",
-      "title": "Advertiser: Promote Your GitHub Repositories on Bluesky",
+      "title": "Advertiser: post your papers and repositories to Bluesky on a schedule",
+      "tagline": "GitHub Action that posts one of your papers or repositories to Bluesky on a schedule",
       "primary_resource": "primary",
       "resources": [
         {
@@ -2759,7 +2785,8 @@
     {
       "id": "tuber-access-youtube-api-via-r",
       "kind": "software",
-      "title": "🍠 tuber: Access YouTube API via R",
+      "title": "tuber: an R client for the YouTube Data API",
+      "tagline": "🍠 R client for the YouTube Data API: search videos, channels, playlists, comments and captions; upload and manage videos",
       "primary_resource": "primary",
       "resources": [
         {
@@ -3037,7 +3064,8 @@
     {
       "id": "get-notified-when-cited-article-is-retracted",
       "kind": "software",
-      "title": "Get Notified When Cited Article is Retracted",
+      "title": "retract: check your bibliography for retractions and corrections",
+      "tagline": "Check BibTeX and CSL JSON bibliographies for retractions and corrections, from the command line or a GitHub Action",
       "primary_resource": "primary",
       "resources": [
         {
@@ -3222,7 +3250,8 @@
     {
       "id": "user-auto-compute-citations-to-software-from-github",
       "kind": "software",
-      "title": "user: Estimate Python Package Use on GitHub",
+      "title": "user: estimate how often a Python library is used in a public GitHub repository",
+      "tagline": "Estimate how often a Python package is imported in public GitHub repositories, as an alternative to downloads",
       "primary_resource": "primary",
       "resources": [
         {
@@ -3252,7 +3281,8 @@
     {
       "id": "autosum-summarize-publications-automatically-and-discover-miscitations",
       "kind": "software",
-      "title": "AutoSum: Summarize Publications Automatically and Discover Miscitations",
+      "title": "Anekanta: what do later authors cite a paper for?",
+      "tagline": "Find how later authors cite a paper and inspect each attribution in context.",
       "primary_resource": "primary",
       "resources": [
         {
@@ -3370,7 +3400,8 @@
     {
       "id": "superdf-save-metadata-with-the-data-in-r-and-python-dataframes",
       "kind": "software",
-      "title": "studyframe: Persistent Metadata for R Data Frames",
+      "title": "studyframe: data with collection context",
+      "tagline": "R package that keeps data together with its collection context: units, sampling, weights and assignment",
       "primary_resource": "primary",
       "resources": [
         {
@@ -3400,7 +3431,8 @@
     {
       "id": "not-to-code-evidence-from-static-code-analysis-of-replication-scripts",
       "kind": "software",
-      "title": "Not to Code: Evidence From Static Code Analysis of Replication Scripts",
+      "title": "Not to Code: Static Analysis of Research Code",
+      "tagline": "Static analysis of research code in R, Python and Stata: duplication, structure and environment evidence",
       "primary_resource": "primary",
       "resources": [
         {
@@ -3576,7 +3608,8 @@
     {
       "id": "naampy-infer-sociodemographic-characteristics-from-indian-names",
       "kind": "software",
-      "title": "naampy: Infer Sociodemographic Characteristics from Indian Names",
+      "title": "naampy: gender patterns in Indian first names, from electoral rolls",
+      "tagline": "Estimate gender patterns in Indian first names from electoral rolls, with calibrated scores for aggregate research",
       "primary_resource": "primary",
       "resources": [
         {
@@ -3641,7 +3674,8 @@
     {
       "id": "pranaam-predict-religion-from-name",
       "kind": "software",
-      "title": "pranaam: Predict Religion From Name",
+      "title": "pranaam: how closely a name follows patterns of Muslim names, as a calibrated probability",
+      "tagline": "Calibrated probability that an English- or Hindi-script name follows patterns of Muslim names, for aggregate research",
       "primary_resource": "primary",
       "resources": [
         {
@@ -3675,6 +3709,7 @@
       "id": "naamkaran-a-generative-model-for-names",
       "kind": "software",
       "title": "naamkaran: a generative model for names",
+      "tagline": "Generate synthetic name-like strings for testing and demos with a character-level model trained on Florida voter names",
       "primary_resource": "primary",
       "resources": [
         {
@@ -3707,7 +3742,8 @@
     {
       "id": "parsernaam-ml-assisted-name-parser",
       "kind": "software",
-      "title": "parsernaam: ML-assisted name parser",
+      "title": "parsernaam: first name or last name?",
+      "tagline": "Tell first names from last names, and first-last from last-first order, in name strings with a character-level model",
       "primary_resource": "primary",
       "resources": [
         {
@@ -3758,7 +3794,8 @@
     {
       "id": "instate-predict-spoken-language-from-last-name",
       "kind": "software",
-      "title": "instate: State and Language Composition from Indian Surnames",
+      "title": "instate: state and language composition estimates for Indian surnames",
+      "tagline": "Estimate the Indian state and language composition associated with a surname, from electoral rolls",
       "primary_resource": "primary",
       "resources": [
         {
@@ -6372,7 +6409,8 @@
     {
       "id": "notnews-predict-the-type-of-news-based-on-story-text-and-url",
       "kind": "software",
-      "title": "notnews: Predict the Type of News Based on Story Text and URL",
+      "title": "notnews: is this hard news or soft news?",
+      "tagline": "Classify news stories as hard or soft news, and by topic, from text or URL (US and UK models)",
       "primary_resource": "primary",
       "resources": [
         {
@@ -7881,6 +7919,7 @@
       "id": "autosense-automated-street-condition-assessment",
       "kind": "software",
       "title": "AutoSense: Automated Street Condition Assessment",
+      "tagline": "Assess street conditions at scale from sampled OpenStreetMap locations, Street View images and Cloud Vision",
       "primary_resource": "primary",
       "resources": [
         {
@@ -8558,7 +8597,8 @@
     {
       "id": "preen-python-package-development",
       "kind": "software",
-      "title": "preen: Python Package Development Checks",
+      "title": "preen: keep Python packages up to standard",
+      "tagline": "Python package CLI: scaffold, check and fix packages against a shared standard, and cut releases",
       "primary_resource": "primary",
       "resources": [
         {
@@ -8618,7 +8658,8 @@
     {
       "id": "offprint-academic-website-theme",
       "kind": "software",
-      "title": "Offprint: A Jekyll Theme for Academic Websites",
+      "title": "Offprint: a minimal Jekyll theme for academic personal sites",
+      "tagline": "A minimal Jekyll theme for academic personal sites. Typographic, no sidebar, no JavaScript, dark mode.",
       "primary_resource": "primary",
       "resources": [
         {
@@ -8768,7 +8809,8 @@
     {
       "id": "get-weather-data",
       "kind": "software",
-      "title": "Weather Data by Location and Date",
+      "title": "get-weather-data: historical daily weather for US ZIP codes from NOAA stations",
+      "tagline": "Historical daily weather for US ZIP codes or coordinates from NOAA stations, in Python or a no-code app",
       "primary_resource": "primary",
       "resources": [
         {
@@ -9380,7 +9422,8 @@
     {
       "id": "espncricinfo-python-client",
       "kind": "software",
-      "title": "ESPNcricinfo Python Client",
+      "title": "python-espncricinfo: ESPNcricinfo match, series and player data in Python",
+      "tagline": "Python client for ESPNcricinfo cricket data: matches, series, seasons, teams and players",
       "primary_resource": "primary",
       "resources": [
         {
@@ -9485,7 +9528,8 @@
     {
       "id": "nom-de-broom-clean-and-deduplicate-lists-of-messy-names",
       "kind": "software",
-      "title": "nom-de-broom: Clean and Deduplicate Lists of Messy Names",
+      "title": "nom-de-broom: clean, parse and deduplicate messy lists of names",
+      "tagline": "Clean, parse and deduplicate messy lists of people's names in Python or from CSV files",
       "primary_resource": "primary",
       "resources": [
         {
@@ -9509,7 +9553,8 @@
     {
       "id": "search-names-find-people-s-names-across-text-corpora",
       "kind": "software",
-      "title": "search-names: Find People’s Names Across Text Corpora",
+      "title": "search-names: find people’s names across text corpora",
+      "tagline": "Find people's names in large text corpora in Python: clean names, add aliases, and run exact or fuzzy search",
       "primary_resource": "primary",
       "resources": [
         {
@@ -9536,7 +9581,8 @@
     {
       "id": "finite-selection-randomized-treatment-groups-with-balanced-covariates",
       "kind": "software",
-      "title": "finite-selection: Randomized Treatment Groups With Balanced Covariates",
+      "title": "finite-selection: randomized treatment groups with balanced covariates",
+      "tagline": "Randomly assign units to treatment groups with balanced covariates, using the Finite Selection Model in Python",
       "primary_resource": "primary",
       "resources": [
         {
@@ -9561,7 +9607,8 @@
     {
       "id": "tf-inference-tf-critical-values-for-single-instrument-iv",
       "kind": "software",
-      "title": "tf-inference: tF Critical Values for Single-Instrument IV",
+      "title": "tf-inference: valid t-tests for IV estimates with one instrument",
+      "tagline": "Valid t-tests for IV estimates with one instrument: tF critical values and confidence intervals in Python",
       "primary_resource": "primary",
       "resources": [
         {
@@ -9586,7 +9633,8 @@
     {
       "id": "winference-calibrating-win-rates-when-preferences-cycle",
       "kind": "software",
-      "title": "winference: Calibrating Win Rates When Preferences Cycle",
+      "title": "winference: Win rate calibration under non-transitivity",
+      "tagline": "Calibrate pairwise win rates, as in LLM arenas, when preferences cycle: A beats B, B beats C, C beats A",
       "primary_resource": "primary",
       "resources": [
         {
@@ -9610,7 +9658,8 @@
     {
       "id": "stagecoachml-reusable-representations-for-online-prediction",
       "kind": "software",
-      "title": "stagecoachml: Reusable Representations for Online Prediction",
+      "title": "stagecoachml: reusable representations for online prediction",
+      "tagline": "Split a scikit-learn model into a reusable upstream encoder and a fast online estimator for prediction",
       "primary_resource": "primary",
       "resources": [
         {
@@ -9634,7 +9683,8 @@
     {
       "id": "rowvoi-the-fewest-columns-that-tell-rows-apart",
       "kind": "software",
-      "title": "rowvoi: The Fewest Columns That Tell Rows Apart",
+      "title": "rowvoi: the fewest columns that tell rows apart",
+      "tagline": "Find the fewest columns that tell rows apart, and which column to ask about next to identify a record",
       "primary_resource": "primary",
       "resources": [
         {
@@ -9658,7 +9708,8 @@
     {
       "id": "savitr-fast-ocr-of-indian-electoral-rolls-on-apple-silicon",
       "kind": "software",
-      "title": "savitr: Fast OCR of Indian Electoral Rolls on Apple Silicon",
+      "title": "savitr: fast Surya OCR of Indian electoral rolls on Apple Silicon",
+      "tagline": "Fast Surya OCR on Apple Silicon, and a pipeline from scanned Indian electoral roll PDFs to voter CSVs",
       "primary_resource": "primary",
       "resources": [
         {
@@ -9682,7 +9733,8 @@
     {
       "id": "batchlane-one-interface-for-llm-batch-jobs",
       "kind": "software",
-      "title": "batchlane: One Interface for LLM Batch Jobs",
+      "title": "batchlane: one interface for asynchronous LLM batches",
+      "tagline": "Submit LLM batch jobs to eight providers' batch APIs through one Python interface; map() returns answers in input order",
       "primary_resource": "primary",
       "resources": [
         {
@@ -9706,7 +9758,8 @@
     {
       "id": "slosizer-size-reserved-llm-capacity-to-latency-targets",
       "kind": "software",
-      "title": "slosizer: Size Reserved LLM Capacity to Latency Targets",
+      "title": "slosizer: profit-aware reserved LLM capacity planning",
+      "tagline": "Decide how much reserved LLM capacity to buy for p95/p99 latency targets, from your request logs",
       "primary_resource": "primary",
       "resources": [
         {
@@ -9731,6 +9784,7 @@
       "id": "understudy-scenario-testing-for-ai-agents",
       "kind": "software",
       "title": "understudy: Scenario Testing for AI Agents",
+      "tagline": "Test AI agents with simulated multi-turn users and assert on the tool calls they make",
       "primary_resource": "primary",
       "resources": [
         {
@@ -9754,7 +9808,8 @@
     {
       "id": "paper-voice-listen-to-academic-papers-math-included",
       "kind": "software",
-      "title": "paper-voice: Listen to Academic Papers, Math Included",
+      "title": "Paper Voice: academic papers as audio narration, math included",
+      "tagline": "Listen to academic papers: convert PDFs, LaTeX and Markdown to audio, with equations explained in words",
       "primary_resource": "primary",
       "resources": [
         {
@@ -9778,7 +9833,8 @@
     {
       "id": "dialtone-parse-validate-and-format-phone-numbers-in-r",
       "kind": "software",
-      "title": "dialtone: Parse, Validate and Format Phone Numbers in R",
+      "title": "dialtone: parse, validate and format phone numbers in R",
+      "tagline": "Parse, validate and format phone numbers in R from libphonenumber metadata",
       "primary_resource": "primary",
       "resources": [
         {
@@ -9803,7 +9859,8 @@
     {
       "id": "idcheck-validate-identity-numbers-and-check-digits-in-r",
       "kind": "software",
-      "title": "idcheck: Validate Identity Numbers and Check Digits in R",
+      "title": "idcheck: validate identity, mobile and card numbers in R, check digits included",
+      "tagline": "Validate Indian identity and mobile numbers, US SSNs, UK NHS numbers and card numbers in R, with check digits",
       "primary_resource": "primary",
       "resources": [
         {
@@ -9828,7 +9885,8 @@
     {
       "id": "foliolab-build-a-portfolio-site-from-github-repositories",
       "kind": "software",
-      "title": "FolioLab: Build a Portfolio Site From GitHub Repositories",
+      "title": "FolioLab: a portfolio website built from your GitHub repositories",
+      "tagline": "Build a portfolio website from your GitHub repositories, with AI-written project summaries; web app and GitHub Action",
       "primary_resource": "primary",
       "resources": [
         {
@@ -9852,7 +9910,8 @@
     {
       "id": "allstar-tally-stats-across-your-github-repositories",
       "kind": "software",
-      "title": "allstar: Tally Stats Across Your GitHub Repositories",
+      "title": "allstar: tally stats across your GitHub repositories",
+      "tagline": "GitHub Action that totals stars, forks and issues across all public repositories of your users and orgs",
       "primary_resource": "primary",
       "resources": [
         {
@@ -9876,7 +9935,8 @@
     {
       "id": "starclass-cluster-your-starred-github-repositories",
       "kind": "software",
-      "title": "starclass: Cluster Your Starred GitHub Repositories",
+      "title": "starclass: cluster your starred GitHub repositories by topic",
+      "tagline": "GitHub Action that clusters your starred repositories into topics by semantic similarity",
       "primary_resource": "primary",
       "resources": [
         {
@@ -9900,7 +9960,8 @@
     {
       "id": "datasky-post-a-random-dataverse-dataset-to-bluesky",
       "kind": "software",
-      "title": "datasky: Post a Random Dataverse Dataset to Bluesky",
+      "title": "datasky: post a random Dataverse dataset to Bluesky",
+      "tagline": "GitHub Action that posts a random dataset from your Harvard Dataverse collection to Bluesky",
       "primary_resource": "primary",
       "resources": [
         {
@@ -9924,7 +9985,8 @@
     {
       "id": "ycombo-post-a-random-github-repository-to-hacker-news",
       "kind": "software",
-      "title": "ycombo: Post a Random GitHub Repository to Hacker News",
+      "title": "ycombo: post a random GitHub repository to Hacker News",
+      "tagline": "GitHub Action that submits a random repository of yours to Hacker News as a Show HN post",
       "primary_resource": "primary",
       "resources": [
         {
@@ -9948,7 +10010,8 @@
     {
       "id": "citation-sync-keep-citation-cff-in-sync-with-pyproject-toml",
       "kind": "software",
-      "title": "citation-sync: Keep CITATION.cff in Sync With pyproject.toml",
+      "title": "citation-sync: keep CITATION.cff in sync with pyproject.toml",
+      "tagline": "GitHub Action that keeps CITATION.cff in sync with pyproject.toml metadata",
       "primary_resource": "primary",
       "resources": [
         {
