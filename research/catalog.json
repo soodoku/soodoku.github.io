@@ -817,7 +817,7 @@
     {
       "id": "stable-cart-lower-bootstrap-prediction-variance-cart",
       "kind": "software",
-      "title": "stable-cart: Lower Bootstrap Prediction Variance CART",
+      "title": "stable-cart: choose models whose predictions hold up when you refit",
       "tagline": "Bootstrap audits of prediction instability for fitted models and model-building pipelines",
       "primary_resource": "primary",
       "resources": [
@@ -2373,6 +2373,14 @@
           "kind": "webpage",
           "role": "documentation",
           "url": "https://gojiplus.github.io/piinata/",
+          "new_tab": true
+        },
+        {
+          "id": "repository",
+          "kind": "repository",
+          "role": "code",
+          "url": "https://github.com/gojiplus/piinata",
+          "label": "Source code",
           "new_tab": true
         },
         {
