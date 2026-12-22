@@ -238,13 +238,19 @@
         },
         "publication": {
           "type": "object",
-          "description": "Bibliographic record of the published version. Display text, BibTeX, Scholar tags and CITATION.cff are generated from it.",
+          "description": "Bibliographic record for an accepted or published work. Display text, BibTeX, Scholar tags and CITATION.cff are generated from it.",
           "additionalProperties": false,
-          "required": [
-            "venue",
-            "year"
+          "required": ["venue"],
+          "oneOf": [
+            {"required": ["year"]},
+            {
+              "required": ["status"],
+              "not": {"required": ["year"]},
+              "properties": {"type": {"const": "article"}}
+            }
           ],
           "properties": {
+            "status": {"const": "accepted"},
             "type": {
               "enum": [
                 "article",

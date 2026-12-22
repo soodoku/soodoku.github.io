@@ -400,6 +400,7 @@ class CatalogTests(unittest.TestCase):
         cases = [
             ["Journal, 2026."],
             {"venue": "Journal"},
+            {"venue": "Journal", "status": "accepted", "year": 2023},
             {"venue": "Journal", "year": 2026, "pages": "1-20"},
             {"type": "preprint", "venue": "arXiv", "year": 2026},
             {"venue": "Journal", "year": 2026, "arxiv": "2304.10660"},
@@ -447,6 +448,20 @@ class CatalogTests(unittest.TestCase):
             with self.subTest(expected=expected):
                 self.entry["publication"] = publication
                 self.assertIn(expected, render(self.catalog, LIST))
+
+    def test_accepted_article_has_no_publication_year(self):
+        self.entry["publication"] = {"venue": "Test Journal", "status": "accepted"}
+        validate_catalog(self.catalog)
+        self.assertIn("Accepted at <i>Test Journal</i>.", render(self.catalog, LIST))
+        bib = research_catalog.format_bibtex(self.entry)
+        self.assertIn("note = {Accepted}", bib)
+        self.assertNotIn("year =", bib)
+        meta = research_catalog.render_scholar_meta(self.entry)
+        self.assertIn("citation_journal_title", meta)
+        self.assertNotIn("citation_publication_date", meta)
+        cff = research_catalog.format_cff(self.entry, "owner/repo")
+        self.assertIn("notes: Accepted", cff)
+        self.assertNotIn("year:", cff)
 
     def test_citations_use_structured_fields_and_author_order(self):
         self.entry["coauthors"] = ["Ann Lee", "Floor van Maaren"]
