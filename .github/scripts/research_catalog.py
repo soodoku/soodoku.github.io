@@ -315,6 +315,8 @@ def publication_nodes(pub):
     if pub.get("type") == "preprint":
         return [f"arXiv:{pub['arxiv']}, {pub.get('note', pub['year'])}."]
     venue = {"tag": "i", "children": [pub["venue"]]}
+    if pub.get("status") == "accepted":
+        return ["Accepted at ", venue, "."]
     parts = []
     if "volume" in pub:
         parts.append(pub["volume"] + (f"({pub['issue']})" if "issue" in pub else ""))
@@ -332,7 +334,7 @@ def parse_publication(entry):
     pub = entry.get("publication")
     if not pub:
         return {}
-    info = {"year": str(pub["year"])}
+    info = {"year": str(pub["year"])} if "year" in pub else {}
     if pub.get("type") != "preprint":
         info["venue"] = pub["venue"]
     if "volume" in pub:
@@ -400,6 +402,8 @@ def format_bibtex(entry):
         fields.append(("pages", pub_info["pages"]))
     if year:
         fields.append(("year", year))
+    elif entry.get("publication", {}).get("status") == "accepted":
+        fields.append(("note", "Accepted"))
     elif entry["kind"] == "paper":
         fields.append(("note", "Working paper"))
     if doi := extract_doi(entry):
@@ -501,6 +505,8 @@ def format_cff(entry, repo):
         lines.append(f"  start: {scalar(pages[0])}")
         if len(pages) > 1:
             lines.append(f"  end: {scalar(pages[1])}")
+    if pub.get("status") == "accepted":
+        lines.append("  notes: Accepted")
     if year := pub_info.get("year"):
         lines.append(f"  year: {int(year)}")
     if doi:

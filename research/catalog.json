@@ -8127,11 +8127,7 @@
           "role": "manuscript",
           "url": "papers/cricket_paper.pdf",
           "new_tab": true,
-          "source": {
-            "repo": "outside-edge/fairly_random",
-            "ref": "master",
-            "path": "ms/cricket_paper.pdf"
-          }
+          "sync_note": "Keep the September 5, 2023 manuscript with the journal citation. The December 19, 2026 working draft is a separate version."
         },
         {
           "id": "link-2",
@@ -8260,7 +8256,7 @@
       ],
       "publication": {
         "venue": "Journal of Sports Analytics",
-        "year": 2023
+        "status": "accepted"
       },
       "site_author_position": 3
     },
