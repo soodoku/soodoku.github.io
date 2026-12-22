@@ -4350,7 +4350,7 @@
     {
       "id": "all-in-the-eye-of-the-beholder-partisan-affect-and-ideological-accountability",
       "kind": "paper",
-      "title": "All in the Eye of the Beholder: Partisan Affect and Ideological Accountability",
+      "title": "All in the Eye of the Beholder: Asymmetry in Ideological Accountability",
       "primary_resource": "primary",
       "resources": [
         {
@@ -6923,6 +6923,14 @@
           "sync_note": "A replication and audit repository exists. No maintained source for this edition was verified."
         },
         {
+          "id": "link-3",
+          "kind": "repository",
+          "role": "replication",
+          "url": "https://github.com/finite-sample/know_serious",
+          "label": "Replication Materials",
+          "new_tab": true
+        },
+        {
           "id": "link-4",
           "kind": "pdf",
           "role": "press",
@@ -6977,6 +6985,10 @@
             "🗃"
           ]
         },
+        {
+          "resource": "link-3"
+        },
+        " | ",
         {
           "resource": "link-2"
         }

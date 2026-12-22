@@ -1,12 +1,14 @@
-"""Compare each software repository's title and description with the catalog.
+"""Compare repository titles and descriptions with the catalog.
 
 The catalog is the only source. For a software entry with a ``tagline``, the
 entry's ``title`` is the README's H1, and the ``tagline`` is the repository's
 GitHub description and, for a Python package, the ``description`` in
-pyproject.toml. Without --set-descriptions this reads the public copies and
-exits 1 if any differs. --set-descriptions also sets each stale GitHub
-description from the catalog; README and pyproject.toml changes go through a
-pull request in the package's own repository.
+pyproject.toml. For a paper with a ``publication``, each replication
+repository's GitHub description names the paper, its venue and its year.
+Without --set-descriptions this reads the public copies and exits 1 if any
+differs. --set-descriptions also sets each stale GitHub description from the
+catalog; README and pyproject.toml changes go through a pull request in the
+package's own repository.
 
 Requires an authenticated gh CLI, because GitHub's anonymous rate limit is too
 low for one request per repository.
@@ -19,6 +21,7 @@ import re
 import subprocess
 import sys
 import tomllib
+from concurrent.futures import ThreadPoolExecutor
 
 from research_catalog import load_catalog
 
@@ -39,6 +42,28 @@ def code_repository(entry):
         if match:
             return match.group(1)
     return None
+
+
+def replication_repositories(entry):
+    """Return the GitHub repositories the entry lists as replication material."""
+    repos = []
+    for resource in entry["resources"]:
+        match = GITHUB_REPO.match(resource.get("url", ""))
+        if resource.get("role") == "replication" and match:
+            repos.append(match.group(1))
+    return repos
+
+
+def paper_description(entry):
+    """Return the GitHub description for a published paper's replication repo."""
+    publication = entry["publication"]
+    source = ", ".join(
+        str(part)
+        for part in (publication["venue"], publication.get("year"))
+        if part is not None
+    )
+    title = entry["title"]
+    return f'Replication materials for "{title}" ({source})'
 
 
 def readme_title(text, rst=False):
@@ -120,45 +145,84 @@ def set_description(repo, text):
     gh_api(f"repos/{repo}", "--method", "PATCH", "-f", f"description={text}")
 
 
+def expected_descriptions(entries):
+    """Map each checked repository to its catalog entry and description.
+
+    Raises ValueError if two entries claim one repository, because the
+    repository can have only one description.
+    """
+    expected = {}
+    problems = []
+
+    def claim(repo, entry, description):
+        if repo in expected:
+            raise ValueError(
+                f"{repo} is claimed by {expected[repo][0]['id']} and {entry['id']}"
+            )
+        expected[repo] = (entry, description)
+
+    for entry in entries:
+        if entry["kind"] == "software" and "tagline" in entry:
+            repo = code_repository(entry)
+            if repo is None:
+                problems.append(f"{entry['id']}: no GitHub code repository")
+            else:
+                claim(repo, entry, entry["tagline"])
+        elif entry["kind"] == "paper" and "publication" in entry:
+            for repo in replication_repositories(entry):
+                claim(repo, entry, paper_description(entry))
+    return expected, problems
+
+
+def check(repo, entry, description):
+    """Return the differences between one repository and the catalog."""
+    about = gh_api(f"repos/{repo}")
+    if about is None:
+        return None
+    if entry["kind"] == "paper":
+        found = about["description"]
+        if found == description:
+            return []
+        return [("GitHub description", found, description)]
+    return drift(
+        entry,
+        readme(repo),
+        about["description"],
+        file_text(repo, "pyproject.toml"),
+    )
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--set-descriptions", action="store_true")
     args = parser.parse_args()
-    entries = [
-        e
-        for e in load_catalog()["entries"]
-        if e["kind"] == "software" and "tagline" in e
-    ]
-    stale = 0
-    for entry in entries:
-        repo = code_repository(entry)
-        if repo is None:
-            print(f"{entry['id']}: no GitHub code repository in the catalog")
-            stale += 1
-            continue
-        about = gh_api(f"repos/{repo}")
-        if about is None:
+    expected, missing = expected_descriptions(load_catalog()["entries"])
+    for problem in missing:
+        print(problem)
+    stale = len(missing)
+    repos = sorted(expected)
+    # Each repository needs up to three API calls; running them one after
+    # another took about 100 seconds for the software entries alone.
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        results = pool.map(lambda repo: check(repo, *expected[repo]), repos)
+    for repo, problems in zip(repos, results):
+        if problems is None:
             print(f"{repo}: repository not found")
             stale += 1
             continue
-        problems = drift(
-            entry,
-            readme(repo),
-            about["description"],
-            file_text(repo, "pyproject.toml"),
-        )
-        for field, found, expected in problems:
+        for field, found, wanted in problems:
             if field == "GitHub description" and args.set_descriptions:
-                set_description(repo, expected)
-                print(f"{repo}: set GitHub description to {expected!r}")
+                set_description(repo, wanted)
+                print(f"{repo}: set GitHub description to {wanted!r}")
                 continue
-            print(f"{repo}: {field} is {found!r}; catalog has {expected!r}")
+            print(f"{repo}: {field} is {found!r}; catalog has {wanted!r}")
         if any(
             field != "GitHub description" or not args.set_descriptions
             for field, _, _ in problems
         ):
             stale += 1
-    print(f"{len(entries) - stale} of {len(entries)} repositories match the catalog.")
+    total = len(repos) + len(missing)
+    print(f"{total - stale} of {total} repositories match the catalog.")
     sys.exit(1 if stale else 0)
 
 
