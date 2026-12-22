@@ -242,7 +242,7 @@
           "additionalProperties": false,
           "required": ["venue"],
           "oneOf": [
-            {"required": ["year"]},
+            {"required": ["year"], "not": {"required": ["status"]}},
             {
               "required": ["status"],
               "not": {"required": ["year"]},
