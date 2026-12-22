@@ -181,7 +181,7 @@ only in the sync job. It does not approve PRs. PRs created using `GITHUB_TOKEN` 
 not trigger additional push/PR workflows; validation runs before the bot creates
 the PR. If fresh PR checks are required, close and reopen that PR manually.
 
-## Software titles and descriptions
+## Repository titles and descriptions
 
 A software entry's `title` is the H1 of its repository's README, in the form
 `name: what it does`. Its optional `tagline` is one sentence used as the
@@ -193,7 +193,14 @@ python .github/scripts/sync_repo_metadata.py                     # report drift
 python .github/scripts/sync_repo_metadata.py --set-descriptions  # also fix GitHub descriptions
 ```
 
-The check covers entries that have a `tagline` and exits 1 on any difference.
+A published paper's replication repository gets the description
+`Replication materials for "<title>" (<venue>, <year>)`, built from the
+entry's `title` and `publication`. This covers every resource with the
+`replication` role on an entry that has a `publication`, preprints included;
+related repositories, such as a package the paper uses, keep their own
+descriptions. A repository claimed by two entries is an error.
+
+The check covers these entries and exits 1 on any difference.
 It needs an authenticated `gh` CLI. `--set-descriptions` sets GitHub
 descriptions directly; README and pyproject.toml changes go through a pull
 request in the package's repository. The **Sync papers** workflow runs the

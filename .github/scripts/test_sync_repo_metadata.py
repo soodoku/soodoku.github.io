@@ -1,6 +1,13 @@
 import unittest
 
-from sync_repo_metadata import code_repository, drift, readme_title
+from sync_repo_metadata import (
+    code_repository,
+    drift,
+    expected_descriptions,
+    paper_description,
+    readme_title,
+    replication_repositories,
+)
 
 ENTRY = {
     "id": "tool",
@@ -92,6 +99,77 @@ class DriftTest(unittest.TestCase):
 
     def test_r_package_without_pyproject(self):
         self.assertEqual(drift(ENTRY, self.readme, ENTRY["tagline"], None), [])
+
+
+PAPER = {
+    "id": "paper",
+    "kind": "paper",
+    "title": "Typecast: A Routine Mental Shortcut",
+    "publication": {"venue": "Political Behavior", "volume": "45", "year": 2023},
+    "primary_resource": "pdf",
+    "resources": [
+        {"id": "pdf", "role": "manuscript", "url": "papers/typecast.pdf"},
+        {
+            "id": "rep",
+            "role": "replication",
+            "url": "https://github.com/o/typecast/",
+        },
+        {"id": "pkg", "role": "related", "url": "https://github.com/o/tool"},
+    ],
+}
+
+
+class PaperDescriptionTest(unittest.TestCase):
+    def test_names_title_venue_and_year(self):
+        self.assertEqual(
+            paper_description(PAPER),
+            'Replication materials for "Typecast: A Routine Mental Shortcut" '
+            "(Political Behavior, 2023)",
+        )
+
+    def test_preprint_without_year(self):
+        entry = dict(PAPER, publication={"type": "preprint", "venue": "arXiv"})
+        self.assertEqual(
+            paper_description(entry),
+            'Replication materials for "Typecast: A Routine Mental Shortcut" '
+            "(arXiv)",
+        )
+
+    def test_only_replication_repositories(self):
+        self.assertEqual(replication_repositories(PAPER), ["o/typecast"])
+
+
+class ExpectedDescriptionsTest(unittest.TestCase):
+    def test_software_and_published_papers(self):
+        unpublished = {k: v for k, v in PAPER.items() if k != "publication"}
+        expected, missing = expected_descriptions(
+            [dict(ENTRY, kind="software"), PAPER, dict(unpublished, id="draft")]
+        )
+        self.assertEqual(
+            {repo: entry["id"] for repo, (entry, _) in expected.items()},
+            {"o/tool": "tool", "o/typecast": "paper"},
+        )
+        self.assertEqual(missing, [])
+
+    def test_repository_claimed_twice_is_an_error(self):
+        paper = dict(
+            PAPER,
+            resources=[
+                {"id": "rep", "role": "replication", "url": "https://github.com/o/tool"}
+            ],
+        )
+        with self.assertRaises(ValueError):
+            expected_descriptions([dict(ENTRY, kind="software"), paper])
+
+    def test_software_without_repository_is_reported(self):
+        entry = dict(
+            ENTRY,
+            kind="software",
+            resources=[{"id": "primary", "url": "https://o.github.io/tool/"}],
+        )
+        expected, missing = expected_descriptions([entry])
+        self.assertEqual(expected, {})
+        self.assertEqual(missing, ["tool: no GitHub code repository"])
 
 
 if __name__ == "__main__":
