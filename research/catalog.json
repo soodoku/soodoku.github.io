@@ -4749,7 +4749,7 @@
     {
       "id": "do-pakistanis-hold-militant-groups-in-low-regard",
       "kind": "paper",
-      "title": "Which Pakistanis Hold Militant Groups in “Low Regard”? Three Interviewers in Blair et al.’s Endorsement Experiment",
+      "title": "Three Interviewers and the Poverty Gradient",
       "primary_resource": "manuscript",
       "resources": [
         {
@@ -4759,7 +4759,7 @@
           "url": "papers/endorsement.pdf",
           "new_tab": true,
           "source": {
-            "repo": "finite-sample/endorsement",
+            "repo": "in-rolls/endorsement",
             "ref": "main",
             "path": "ms/endorsement.pdf"
           }
@@ -4768,7 +4768,7 @@
           "id": "code",
           "kind": "repository",
           "role": "code",
-          "url": "https://github.com/finite-sample/endorsement",
+          "url": "https://github.com/in-rolls/endorsement",
           "label": "Code and Data",
           "new_tab": true
         }
@@ -4792,12 +4792,12 @@
         }
       ],
       "description": [
-        "Three of the 75 interviewers in a Pakistan survey recorded the same four policy answers in most of their interviews. Their 313 respondents came almost entirely from middle- and high-income households. Excluding their interviews reduces the estimated difference between poor and middle-class respondents from 2.2 to 1.0 points on a 100-point scale. The remaining data are consistent with both zero and the published estimate. The average penalty for a militant group’s endorsement grows from 1.3 to 2.1 points, but that average says little about how many people favored the endorsement."
+        "Three of the 75 interviewers in a Pakistan survey recorded the same four policy answers in most of their interviews. Their 313 respondents came almost entirely from middle- and high-income households. Excluding their interviews reduces the estimated difference between poor and middle-class respondents from 2.2 to 1.0 points on a 100-point scale. The remaining data are consistent with both zero and the published estimate. The average penalty for a militant group’s endorsement grows from 1.3 to 2.1 points, an average that is consistent with mild dislike by a few, indifference, or a favorable minority offset by a larger unfavorable one."
       ],
       "description_source": {
         "url": "papers/endorsement.pdf",
         "kind": "manuscript",
-        "reviewed_on": "2026-11-21",
+        "reviewed_on": "2026-12-30",
         "text_type": "summary"
       }
     },
