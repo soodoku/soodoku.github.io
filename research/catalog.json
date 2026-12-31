@@ -1918,7 +1918,7 @@
           "kind": "webpage",
           "role": "related",
           "label": "Exposure counts and denominators",
-          "url": "https://github.com/themains/pwned_survey/blob/master/results/totals.csv"
+          "url": "https://github.com/themains/pwned_survey/blob/master/tabs/exposure_funnel.tex"
         }
       ],
       "summary": [
