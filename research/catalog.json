@@ -588,9 +588,6 @@
           "entry": "not-news-provision-of-apolitical-news-in-the-british-news-media"
         },
         {
-          "entry": "strength-in-numbers-multiple-measures-of-media-ideology"
-        },
-        {
           "entry": "measuring-agendas-and-positions-on-agendas"
         },
         {
@@ -6297,63 +6294,6 @@
       },
       "coauthors": [
         "Suriyan Laohaprapanon"
-      ]
-    },
-    {
-      "id": "strength-in-numbers-multiple-measures-of-media-ideology",
-      "kind": "paper",
-      "title": "Strength in Numbers: Multiple Measures of Media Ideology",
-      "primary_resource": "primary",
-      "resources": [
-        {
-          "id": "primary",
-          "kind": "pdf",
-          "role": "manuscript",
-          "url": "papers/multiple_measures.pdf",
-          "new_tab": true,
-          "source": {
-            "repo": "notnews/uk_media_ideology",
-            "ref": "main",
-            "path": "ms/multiple_measures.pdf"
-          }
-        },
-        {
-          "id": "link-2",
-          "kind": "repository",
-          "role": "replication",
-          "url": "https://github.com/notnews/uk_media_ideology/",
-          "label": "Replication Materials"
-        }
-      ],
-      "summary": [
-        {
-          "resource": "primary"
-        },
-        {
-          "tag": "br"
-        },
-        {
-          "tag": "span",
-          "class": "entry-icon",
-          "children": [
-            "🗃"
-          ]
-        },
-        {
-          "resource": "link-2"
-        }
-      ],
-      "description": [
-        "We combine text-based and audience-based measures of British news outlets' ideology. Parliamentary speeches, party manifestos, and Twitter following patterns provide complementary information about ideological position and differences between measurement approaches."
-      ],
-      "description_source": {
-        "url": "papers/multiple_measures.pdf",
-        "kind": "manuscript",
-        "reviewed_on": "2026-09-19",
-        "text_type": "summary"
-      },
-      "coauthors": [
-        "Philip Habel"
       ]
     },
     {
